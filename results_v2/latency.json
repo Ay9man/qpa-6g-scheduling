@@ -1,0 +1,219 @@
+{
+ "info": {
+  "cpu": "AMD Ryzen 9 6900HS with Radeon Graphics",
+  "torch": "2.11.0+cpu",
+  "python": "3.10.0",
+  "quant_engine": "onednn",
+  "os": "Windows-10-10.0.26300-SP0"
+ },
+ "rows": [
+  {
+   "model": "LSTM",
+   "variant": "eager",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 685.0999998277985,
+   "p99_us": 988.7070014883647
+  },
+  {
+   "model": "LSTM",
+   "variant": "torchscript",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 421.8500016577309,
+   "p99_us": 792.6139990740894
+  },
+  {
+   "model": "LSTM",
+   "variant": "int8",
+   "threads": 1,
+   "max_abs_diff": 0.010219871997833252,
+   "median_us": 1526.1999978974927,
+   "p99_us": 3009.8389988415865
+  },
+  {
+   "model": "LSTM",
+   "variant": "torchscript+int8",
+   "threads": 1,
+   "max_abs_diff": 0.010219871997833252,
+   "median_us": 1328.8000009197276,
+   "p99_us": 2555.1099998847344
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "eager",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 521.6499994276091,
+   "p99_us": 796.910999852116
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "torchscript",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 394.14999992004596,
+   "p99_us": 631.914002151461
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "int8",
+   "threads": 1,
+   "max_abs_diff": 0.007579922676086426,
+   "median_us": 1073.14999877417,
+   "p99_us": 1920.8069976230033
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "torchscript+int8",
+   "threads": 1,
+   "max_abs_diff": 0.007579922676086426,
+   "median_us": 813.5999996738974,
+   "p99_us": 1567.2059972712302
+  },
+  {
+   "model": "Transformer",
+   "variant": "eager",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 1394.0500011813128,
+   "p99_us": 2221.409998237504
+  },
+  {
+   "model": "Transformer",
+   "variant": "torchscript",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 967.1000007074326,
+   "p99_us": 1878.0789991433248
+  },
+  {
+   "model": "Transformer",
+   "variant": "int8",
+   "threads": 1,
+   "max_abs_diff": 0.01966536045074463,
+   "median_us": 2499.250000255415,
+   "p99_us": 4231.981002158134
+  },
+  {
+   "model": "Transformer",
+   "variant": "torchscript+int8",
+   "threads": 1,
+   "max_abs_diff": 0.01966536045074463,
+   "median_us": 1211.4499986637384,
+   "p99_us": 2113.817000354172
+  },
+  {
+   "model": "LSTM",
+   "variant": "eager",
+   "threads": 4,
+   "max_abs_diff": 0.0,
+   "median_us": 556.0000008699717,
+   "p99_us": 739.8090008427945
+  },
+  {
+   "model": "LSTM",
+   "variant": "torchscript",
+   "threads": 4,
+   "max_abs_diff": 0.0,
+   "median_us": 481.999999465188,
+   "p99_us": 647.3109994112745
+  },
+  {
+   "model": "LSTM",
+   "variant": "int8",
+   "threads": 4,
+   "max_abs_diff": 0.010219871997833252,
+   "median_us": 2045.9000006667338,
+   "p99_us": 2649.44199763704
+  },
+  {
+   "model": "LSTM",
+   "variant": "torchscript+int8",
+   "threads": 4,
+   "max_abs_diff": 0.010219871997833252,
+   "median_us": 1845.0000006851042,
+   "p99_us": 2484.3610028256066
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "eager",
+   "threads": 4,
+   "max_abs_diff": 0.0,
+   "median_us": 524.2000006546732,
+   "p99_us": 688.7070017910445
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "torchscript",
+   "threads": 4,
+   "max_abs_diff": 0.0,
+   "median_us": 409.04999877966475,
+   "p99_us": 546.517003094777
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "int8",
+   "threads": 4,
+   "max_abs_diff": 0.007579922676086426,
+   "median_us": 1140.0000003050081,
+   "p99_us": 2036.4199974937942
+  },
+  {
+   "model": "CNN-LSTM",
+   "variant": "torchscript+int8",
+   "threads": 4,
+   "max_abs_diff": 0.007579922676086426,
+   "median_us": 826.4999996754341,
+   "p99_us": 1306.4699977257972
+  },
+  {
+   "model": "Transformer",
+   "variant": "eager",
+   "threads": 4,
+   "max_abs_diff": 0.0,
+   "median_us": 1449.6000003418885,
+   "p99_us": 2242.77300032554
+  },
+  {
+   "model": "Transformer",
+   "variant": "torchscript",
+   "threads": 4,
+   "max_abs_diff": 0.0,
+   "median_us": 949.6499988017604,
+   "p99_us": 1353.003999684006
+  },
+  {
+   "model": "Transformer",
+   "variant": "int8",
+   "threads": 4,
+   "max_abs_diff": 0.01966536045074463,
+   "median_us": 3089.9000012141187,
+   "p99_us": 3845.6510001924457
+  },
+  {
+   "model": "Transformer",
+   "variant": "torchscript+int8",
+   "threads": 4,
+   "max_abs_diff": 0.01966536045074463,
+   "median_us": 1639.3499990954297,
+   "p99_us": 2809.796999499665
+  },
+  {
+   "model": "AR(10)",
+   "variant": "numpy",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 11.000000085914508,
+   "p99_us": 32.40400295908321
+  },
+  {
+   "model": "QPA decision",
+   "variant": "numpy",
+   "threads": 1,
+   "max_abs_diff": 0.0,
+   "median_us": 11.70000177808106,
+   "p99_us": 39.200000173877925
+  }
+ ]
+}
