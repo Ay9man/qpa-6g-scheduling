@@ -1,0 +1,8052 @@
+[
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "Reactive",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.34441096713397,
+  "spectral_eff": 3.3210123776392066,
+  "drop_ratio": [
+   0.03574587374946305,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9642541262505362,
+   0.9999924602986314,
+   1.0
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.4873329501986095,
+   0.078709990456664
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   1.0
+  ],
+  "jain_delivery": 0.9997093065044725,
+  "urllc_pkt_loss": 0.03794247076224862,
+  "urllc_slot_miss": 0.051296875,
+  "urllc_res_MHz": 23.991488707661954
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "MaxWeight",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.34441096713374,
+  "spectral_eff": 3.3210123776392027,
+  "drop_ratio": [
+   0.035745873749463156,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9642541262505361,
+   0.9999924602986301,
+   1.0
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.4873354402321295,
+   0.07866477744695574
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   1.0
+  ],
+  "jain_delivery": 0.9997093065044725,
+  "urllc_pkt_loss": 0.03794247076224862,
+  "urllc_slot_miss": 0.051296875,
+  "urllc_res_MHz": 23.99148870766196
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "FP-norm",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.1007755164194,
+  "spectral_eff": 3.3171288256701428,
+  "drop_ratio": [
+   0.01798172177232629,
+   0.0,
+   0.14157478482497146
+  ],
+  "delivery_ratio": [
+   0.9820182782276723,
+   0.9999999999999993,
+   0.8570019379306134
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.20656064777683034,
+   141.63338477294238
+  ],
+  "p99_delay_ms": [
+   0.0,
+   5.0,
+   200.0
+  ],
+  "jain_delivery": 0.9955040871758631,
+  "urllc_pkt_loss": 0.01873368480319394,
+  "urllc_slot_miss": 0.01671875,
+  "urllc_res_MHz": 12.299622528971668
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.76663349748623,
+  "spectral_eff": 3.3277426097721876,
+  "drop_ratio": [
+   0.018484712027349387,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9815152879726503,
+   0.9999999999999943,
+   1.0000000000000009
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.027421900367082867,
+   0.1271852932323861
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   3.0
+  ],
+  "jain_delivery": 0.9999231315882279,
+  "urllc_pkt_loss": 0.019988371833588602,
+  "urllc_slot_miss": 0.035296875,
+  "urllc_res_MHz": 18.51653023511593
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 209.10100313685322,
+  "spectral_eff": 3.3330724657826742,
+  "drop_ratio": [
+   0.004771020543613571,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9952289794563861,
+   0.999999999999999,
+   1.0000000000000029
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.2769882475326474,
+   0.6255185558180282
+  ],
+  "p99_delay_ms": [
+   0.0,
+   7.0,
+   13.000000000000002
+  ],
+  "jain_delivery": 0.9999949255344659,
+  "urllc_pkt_loss": 0.005186739690501783,
+  "urllc_slot_miss": 0.009578125,
+  "urllc_res_MHz": 21.60462486964956
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.16454869691546,
+  "spectral_eff": 3.3340853827624537,
+  "drop_ratio": [
+   0.002164790481792202,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9978352095182078,
+   0.9999999999999902,
+   0.9999999999999962
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.9386114716503711,
+   1.7641748247382805
+  ],
+  "p99_delay_ms": [
+   0.0,
+   16.0,
+   28.0
+  ],
+  "jain_delivery": 0.9999989570925494,
+  "urllc_pkt_loss": 0.0023295705846762818,
+  "urllc_slot_miss": 0.003796875,
+  "urllc_res_MHz": 23.80792523296671
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.1636113103766,
+  "spectral_eff": 3.3340704408099255,
+  "drop_ratio": [
+   0.002203236047154047,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9977967639528454,
+   1.0000000000000027,
+   0.999999999999999
+  ],
+  "mean_delay_ms": [
+   0.0,
+   1.0560900849593053,
+   1.9219886670579616
+  ],
+  "p99_delay_ms": [
+   0.0,
+   18.000000000000004,
+   33.0
+  ],
+  "jain_delivery": 0.9999989196929496,
+  "urllc_pkt_loss": 0.002379443081700337,
+  "urllc_slot_miss": 0.003796875,
+  "urllc_res_MHz": 23.814541286017448
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 205.06816635761206,
+  "spectral_eff": 3.2687889997722936,
+  "drop_ratio": [
+   0.000161829575121008,
+   0.02301710431848087,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998381704248789,
+   0.9769828956815386,
+   1.0000000000000018
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.01845365480543,
+   33.23309169002094
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   132.0
+  ],
+  "jain_delivery": 0.9998812778580003,
+  "urllc_pkt_loss": 0.0001889905150385265,
+  "urllc_slot_miss": 0.00053125,
+  "urllc_res_MHz": 29.156932879486636
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 204.64440028491808,
+  "spectral_eff": 3.26203416355611,
+  "drop_ratio": [
+   0.00015045471650207475,
+   0.02537168481823755,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.999849545283498,
+   0.974628315181762,
+   1.0000000000000002
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.256247608186676,
+   34.04676525871646
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   134.0
+  ],
+  "jain_delivery": 0.9998553639242939,
+  "urllc_pkt_loss": 0.00017061643718755865,
+  "urllc_slot_miss": 0.00046875,
+  "urllc_res_MHz": 29.28261944477024
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.69455574018667,
+  "spectral_eff": 3.326593689467423,
+  "drop_ratio": [
+   0.02144087792907783,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9785591220709187,
+   1.0000000000000036,
+   1.0000000000000009
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.016656702111559004,
+   0.1035973351474315
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   2.0
+  ],
+  "jain_delivery": 0.9998963766403219,
+  "urllc_pkt_loss": 0.023130339146104104,
+  "urllc_slot_miss": 0.0396875,
+  "urllc_res_MHz": 18.49396167732896
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 209.0815928329452,
+  "spectral_eff": 3.3327630653085603,
+  "drop_ratio": [
+   0.005567106336323553,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9944328936636759,
+   1.000000000000004,
+   1.0000000000000036
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.19379234501668466,
+   0.491349182996347
+  ],
+  "p99_delay_ms": [
+   0.0,
+   5.0,
+   10.0
+  ],
+  "jain_delivery": 0.9999930871543936,
+  "urllc_pkt_loss": 0.0061080684513146,
+  "urllc_slot_miss": 0.0125,
+  "urllc_res_MHz": 21.52704055326428
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.17162375342377,
+  "spectral_eff": 3.3341981592469656,
+  "drop_ratio": [
+   0.0018746171803528486,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9981253828196466,
+   1.0000000000000022,
+   1.0000000000000007
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.9569456703044831,
+   1.820425181448888
+  ],
+  "p99_delay_ms": [
+   0.0,
+   15.0,
+   28.0
+  ],
+  "jain_delivery": 0.9999992180927153,
+  "urllc_pkt_loss": 0.0020395226414574317,
+  "urllc_slot_miss": 0.00365625,
+  "urllc_res_MHz": 24.138532076185886
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.1698834202619,
+  "spectral_eff": 3.3341704183157597,
+  "drop_ratio": [
+   0.001945994450432713,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9980540055495676,
+   0.9999999999999997,
+   1.0000000000000007
+  ],
+  "mean_delay_ms": [
+   0.0,
+   1.0451100643083506,
+   1.9378458879890157
+  ],
+  "p99_delay_ms": [
+   0.0,
+   18.000000000000004,
+   32.0
+  ],
+  "jain_delivery": 0.999999157375813,
+  "urllc_pkt_loss": 0.0020946448750103356,
+  "urllc_slot_miss": 0.003609375,
+  "urllc_res_MHz": 24.10076589449179
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 206.0143641439021,
+  "spectral_eff": 3.2838714036888534,
+  "drop_ratio": [
+   0.0001631157920312761,
+   0.017762989736576706,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998368842079686,
+   0.9822370102634294,
+   0.9999999999999977
+  ],
+  "mean_delay_ms": [
+   0.0,
+   17.933426102421706,
+   30.76190095767119
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   128.0
+  ],
+  "jain_delivery": 0.9999296886819609,
+  "urllc_pkt_loss": 0.00019292781743516246,
+  "urllc_slot_miss": 0.000578125,
+  "urllc_res_MHz": 28.85046612559109
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 205.4026065962407,
+  "spectral_eff": 3.2741199811358475,
+  "drop_ratio": [
+   0.0001439903238615237,
+   0.021162477443388342,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998560096761384,
+   0.9788375225566137,
+   1.0000000000000058
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.600693679969215,
+   32.39869102439576
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   131.0
+  ],
+  "jain_delivery": 0.9998997410825934,
+  "urllc_pkt_loss": 0.00016930400305534667,
+  "urllc_slot_miss": 0.000484375,
+  "urllc_res_MHz": 29.05014630549663
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.7754116154912,
+  "spectral_eff": 3.327882533077121,
+  "drop_ratio": [
+   0.01812469009968705,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9818753099003111,
+   0.9999999999999993,
+   1.0
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.016511928966051612,
+   0.09455759569832864
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   2.0
+  ],
+  "jain_delivery": 0.9999261143450299,
+  "urllc_pkt_loss": 0.01956576804301634,
+  "urllc_slot_miss": 0.03578125,
+  "urllc_res_MHz": 18.54079235268972
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 209.09764128875665,
+  "spectral_eff": 3.3330188778842103,
+  "drop_ratio": [
+   0.0049089019245244295,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9950910980754769,
+   0.9999999999999983,
+   1.0000000000000022
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.16033338849484705,
+   0.4266236594056653
+  ],
+  "p99_delay_ms": [
+   0.0,
+   4.0,
+   9.000000000000002
+  ],
+  "jain_delivery": 0.9999946275015301,
+  "urllc_pkt_loss": 0.005325857708516254,
+  "urllc_slot_miss": 0.010421875,
+  "urllc_res_MHz": 21.26326850204979
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.1659045499764,
+  "spectral_eff": 3.3341069950762985,
+  "drop_ratio": [
+   0.0021091821120051,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9978908178879947,
+   0.9999999999999999,
+   0.9999999999999992
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.6549686744071621,
+   1.3259625839428832
+  ],
+  "p99_delay_ms": [
+   0.0,
+   12.0,
+   23.0
+  ],
+  "jain_delivery": 0.9999990100207302,
+  "urllc_pkt_loss": 0.00225607427327241,
+  "urllc_slot_miss": 0.0035,
+  "urllc_res_MHz": 23.561561124129337
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.15942402414487,
+  "spectral_eff": 3.3340036954178136,
+  "drop_ratio": [
+   0.002374971589930175,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9976250284100698,
+   0.9999999999999898,
+   0.9999999999999967
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.5859697323572355,
+   1.1888200932473252
+  ],
+  "p99_delay_ms": [
+   0.0,
+   13.000000000000002,
+   22.0
+  ],
+  "jain_delivery": 0.9999987445723898,
+  "urllc_pkt_loss": 0.0025474346506234717,
+  "urllc_slot_miss": 0.004015625,
+  "urllc_res_MHz": 23.196694273676396
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 206.1485712263261,
+  "spectral_eff": 3.2860106661717206,
+  "drop_ratio": [
+   0.00017116839372237108,
+   0.017016689558059756,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998288316062776,
+   0.9829833104419394,
+   0.999999999999998
+  ],
+  "mean_delay_ms": [
+   0.0,
+   17.83023195571089,
+   30.584073482344856
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   127.0
+  ],
+  "jain_delivery": 0.9999355602097234,
+  "urllc_pkt_loss": 0.0002008024222284344,
+  "urllc_slot_miss": 0.000578125,
+  "urllc_res_MHz": 28.868742687935907
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 205.37571337064728,
+  "spectral_eff": 3.273691302801469,
+  "drop_ratio": [
+   0.0001447785700229402,
+   0.021311700398031125,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998552214299772,
+   0.978688299601971,
+   0.9999999999999931
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.753576198085412,
+   32.740705013588325
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   131.0
+  ],
+  "jain_delivery": 0.9998983110138221,
+  "urllc_pkt_loss": 0.00016667913479092268,
+  "urllc_slot_miss": 0.000484375,
+  "urllc_res_MHz": 29.125577082106002
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.80018758362527,
+  "spectral_eff": 3.3282774623025286,
+  "drop_ratio": [
+   0.017108539279725683,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9828914607202751,
+   0.9999999999999947,
+   0.9999999999999996
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.021114157864400015,
+   0.1194771795393626
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   3.0
+  ],
+  "jain_delivery": 0.9999342111365468,
+  "urllc_pkt_loss": 0.018669375530715553,
+  "urllc_slot_miss": 0.034875,
+  "urllc_res_MHz": 18.49005064031164
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 209.10691245290366,
+  "spectral_eff": 3.3331666603504853,
+  "drop_ratio": [
+   0.0045286584160266164,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9954713415839731,
+   0.9999999999999983,
+   0.9999999999999998
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.19339264649796786,
+   0.5032130143102466
+  ],
+  "p99_delay_ms": [
+   0.0,
+   5.0,
+   11.0
+  ],
+  "jain_delivery": 0.9999954287307615,
+  "urllc_pkt_loss": 0.004955751283232473,
+  "urllc_slot_miss": 0.009078125,
+  "urllc_res_MHz": 21.248769068959252
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.1628942165054,
+  "spectral_eff": 3.334059010325128,
+  "drop_ratio": [
+   0.0022326466243980944,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9977673533756022,
+   0.9999999999999993,
+   1.0000000000000024
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.6293995808479653,
+   1.29905644247368
+  ],
+  "p99_delay_ms": [
+   0.0,
+   12.0,
+   23.0
+  ],
+  "jain_delivery": 0.9999988906370888,
+  "urllc_pkt_loss": 0.002397817159551305,
+  "urllc_slot_miss": 0.003703125,
+  "urllc_res_MHz": 23.278775322997994
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.15635978853686,
+  "spectral_eff": 3.3339548514659407,
+  "drop_ratio": [
+   0.0025006468212589806,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9974993531787414,
+   0.9999999999999956,
+   0.9999999999999987
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.5802227721587319,
+   1.2013541084955355
+  ],
+  "p99_delay_ms": [
+   0.0,
+   12.0,
+   22.0
+  ],
+  "jain_delivery": 0.9999986080747534,
+  "urllc_pkt_loss": 0.002677365629712459,
+  "urllc_slot_miss": 0.004109375,
+  "urllc_res_MHz": 22.979354726655956
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 205.39744698814656,
+  "spectral_eff": 3.274037736921736,
+  "drop_ratio": [
+   0.000155380576438933,
+   0.0211895850462558,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998446194235613,
+   0.9788104149537622,
+   0.9999999999999961
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.696118876482,
+   32.52936406682203
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   131.0
+  ],
+  "jain_delivery": 0.9998995342546299,
+  "urllc_pkt_loss": 0.00019292781743516246,
+  "urllc_slot_miss": 0.000578125,
+  "urllc_res_MHz": 29.081588616259292
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 205.05272269982902,
+  "spectral_eff": 3.268542827684377,
+  "drop_ratio": [
+   0.0001485183750236712,
+   0.02310466027925316,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998514816249764,
+   0.9768953397207556,
+   0.9999999999999987
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.95708706145892,
+   33.30453331112662
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   133.0
+  ],
+  "jain_delivery": 0.9998802954227722,
+  "urllc_pkt_loss": 0.00017192887131977063,
+  "urllc_slot_miss": 0.000484375,
+  "urllc_res_MHz": 29.18631822261735
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.78835808182816,
+  "spectral_eff": 3.32808889990382,
+  "drop_ratio": [
+   0.01759370933992563,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9824062906600771,
+   0.9999999999999979,
+   0.9999999999999992
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.019595795640049932,
+   0.10538547581709184
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   3.0
+  ],
+  "jain_delivery": 0.9999304045284213,
+  "urllc_pkt_loss": 0.018891176899059378,
+  "urllc_slot_miss": 0.03565625,
+  "urllc_res_MHz": 18.514360618901982
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 209.1053574145585,
+  "spectral_eff": 3.333141873020852,
+  "drop_ratio": [
+   0.004592436084803234,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9954075639152024,
+   0.9999999999999966,
+   0.9999999999999992
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.1825120358818961,
+   0.46160579220879167
+  ],
+  "p99_delay_ms": [
+   0.0,
+   5.0,
+   10.0
+  ],
+  "jain_delivery": 0.9999952988690224,
+  "urllc_pkt_loss": 0.004892754444886297,
+  "urllc_slot_miss": 0.00915625,
+  "urllc_res_MHz": 21.250336269005306
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.1659388815954,
+  "spectral_eff": 3.334107542322712,
+  "drop_ratio": [
+   0.002107774049890254,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9978922259501094,
+   1.0000000000000036,
+   1.0000000000000022
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.6725947541355346,
+   1.343201511258369
+  ],
+  "p99_delay_ms": [
+   0.0,
+   13.000000000000002,
+   24.0
+  ],
+  "jain_delivery": 0.9999990113430104,
+  "urllc_pkt_loss": 0.00222326341996711,
+  "urllc_slot_miss": 0.0034375,
+  "urllc_res_MHz": 23.453592351303826
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 209.15808326331214,
+  "spectral_eff": 3.333982323674265,
+  "drop_ratio": [
+   0.002429960973697593,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9975700390263029,
+   0.999999999999992,
+   0.9999999999999951
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.5793762907550759,
+   1.1684454266845283
+  ],
+  "p99_delay_ms": [
+   0.0,
+   12.0,
+   22.0
+  ],
+  "jain_delivery": 0.9999986857156286,
+  "urllc_pkt_loss": 0.0025986195817797393,
+  "urllc_slot_miss": 0.004078125,
+  "urllc_res_MHz": 23.033810335213914
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 205.50495222172106,
+  "spectral_eff": 3.2757513716177886,
+  "drop_ratio": [
+   0.0001506541215848666,
+   0.02059328199813724,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.999849345878415,
+   0.979406718001871,
+   1.0000000000000027
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.60142957169654,
+   32.241294232422284
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   130.0
+  ],
+  "jain_delivery": 0.9999051453035697,
+  "urllc_pkt_loss": 0.0001509299252043788,
+  "urllc_slot_miss": 0.000453125,
+  "urllc_res_MHz": 29.036126235463602
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.6,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 205.1622555057256,
+  "spectral_eff": 3.2702887819072504,
+  "drop_ratio": [
+   0.00014448004034808178,
+   0.02249700559379258,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9998555199596515,
+   0.9775029944062285,
+   1.000000000000001
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.869858160276273,
+   33.02440039385866
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   132.0
+  ],
+  "jain_delivery": 0.9998865543618115,
+  "urllc_pkt_loss": 0.00016667913479092268,
+  "urllc_slot_miss": 0.00046875,
+  "urllc_res_MHz": 29.141770752805396
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "Reactive",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 206.05738170669417,
+  "spectral_eff": 3.8319832881739413,
+  "drop_ratio": [
+   0.12952786464289648,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8704721353571006,
+   0.9999901267659863,
+   0.9999999999999998
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.6226147365564404,
+   0.17598324380702082
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   2.0
+  ],
+  "jain_delivery": 0.995944403708644,
+  "urllc_pkt_loss": 0.13434207020735148,
+  "urllc_slot_miss": 0.118078125,
+  "urllc_res_MHz": 17.455728048073258
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "MaxWeight",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 206.0573817066946,
+  "spectral_eff": 3.8319832881739493,
+  "drop_ratio": [
+   0.12952786464289642,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8704721353571006,
+   0.9999901267659886,
+   0.9999999999999996
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.620622421836632,
+   0.21215879488488543
+  ],
+  "p99_delay_ms": [
+   0.0,
+   1.0,
+   2.0
+  ],
+  "jain_delivery": 0.995944403708644,
+  "urllc_pkt_loss": 0.13434207020735148,
+  "urllc_slot_miss": 0.118078125,
+  "urllc_res_MHz": 17.45572804807325
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "FP-norm",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 207.33769066615318,
+  "spectral_eff": 3.855792784808863,
+  "drop_ratio": [
+   0.02552901560415649,
+   0.0,
+   0.2627796567919528
+  ],
+  "delivery_ratio": [
+   0.9744709843958388,
+   1.0000000000000013,
+   0.7348922980237269
+  ],
+  "mean_delay_ms": [
+   0.0,
+   1.095546459206421,
+   170.09721771698815
+  ],
+  "p99_delay_ms": [
+   0.0,
+   17.0,
+   200.0
+  ],
+  "jain_delivery": 0.982818035234945,
+  "urllc_pkt_loss": 0.027313066725463717,
+  "urllc_slot_miss": 0.04109375,
+  "urllc_res_MHz": 10.542533596261428
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.07835682970068,
+  "spectral_eff": 3.869566716794808,
+  "drop_ratio": [
+   0.04671339300258719,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.953286606997413,
+   0.9999999999999972,
+   1.0000000000000042
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.6016546686619149,
+   1.2023941942022278
+  ],
+  "p99_delay_ms": [
+   0.0,
+   12.0,
+   22.0
+  ],
+  "jain_delivery": 0.9994998683126325,
+  "urllc_pkt_loss": 0.05085813505734681,
+  "urllc_slot_miss": 0.095359375,
+  "urllc_res_MHz": 14.032664246775743
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 208.81356322937881,
+  "spectral_eff": 3.8832391152965773,
+  "drop_ratio": [
+   0.01125319377976125,
+   0.0007184645369725743,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9887468062202389,
+   0.9992815354630302,
+   0.9999999999999969
+  ],
+  "mean_delay_ms": [
+   0.0,
+   4.205123785770747,
+   7.0331870360314745
+  ],
+  "p99_delay_ms": [
+   0.0,
+   42.0,
+   72.00000000000001
+  ],
+  "jain_delivery": 0.9999733292593199,
+  "urllc_pkt_loss": 0.011957587378583438,
+  "urllc_slot_miss": 0.0160625,
+  "urllc_res_MHz": 17.137819864993364
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 206.73670912387672,
+  "spectral_eff": 3.8446165230926845,
+  "drop_ratio": [
+   0.005866139175293659,
+   0.012979920987187987,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9941338608247074,
+   0.9870200790128227,
+   0.9999999999999982
+  ],
+  "mean_delay_ms": [
+   0.0,
+   16.139552730901254,
+   27.231406008570797
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   123.0
+  ],
+  "jain_delivery": 0.9999714773662121,
+  "urllc_pkt_loss": 0.006180252328586259,
+  "urllc_slot_miss": 0.007421875,
+  "urllc_res_MHz": 19.527426198298937
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 206.45822113613056,
+  "spectral_eff": 3.839437570967012,
+  "drop_ratio": [
+   0.005933391281535919,
+   0.014517172670138929,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9940666087184632,
+   0.9854828273298674,
+   0.9999999999999994
+  ],
+  "mean_delay_ms": [
+   0.0,
+   16.337333498263725,
+   27.84484598829129
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   124.0
+  ],
+  "jain_delivery": 0.9999639971281701,
+  "urllc_pkt_loss": 0.0062576859423867665,
+  "urllc_slot_miss": 0.007421875,
+  "urllc_res_MHz": 19.558162168150105
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 176.9218135586248,
+  "spectral_eff": 3.290158436716908,
+  "drop_ratio": [
+   0.00029202947965181487,
+   0.17914073052309606,
+   0.00260888698358988
+  ],
+  "delivery_ratio": [
+   0.9997079705203482,
+   0.8207837115263547,
+   0.9973004270171748
+  ],
+  "mean_delay_ms": [
+   0.0,
+   35.06340868602061,
+   86.3855325000802
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   193.0
+  ],
+  "jain_delivery": 0.9921058590911159,
+  "urllc_pkt_loss": 0.00033467070371405737,
+  "urllc_slot_miss": 0.000921875,
+  "urllc_res_MHz": 27.031208452087814
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 176.1396068676981,
+  "spectral_eff": 3.275611988816315,
+  "drop_ratio": [
+   0.0002701130375450163,
+   0.1834851780240973,
+   0.0031016803024968677
+  ],
+  "delivery_ratio": [
+   0.9997298869624549,
+   0.8164500790096021,
+   0.9968187342996077
+  ],
+  "mean_delay_ms": [
+   0.0,
+   35.378532165514976,
+   87.61277475353606
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   194.0
+  ],
+  "jain_delivery": 0.991711739395407,
+  "urllc_pkt_loss": 0.00030579715280539357,
+  "urllc_slot_miss": 0.00084375,
+  "urllc_res_MHz": 27.187510047502855
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 207.89751418571709,
+  "spectral_eff": 3.8662036439274607,
+  "drop_ratio": [
+   0.05413039483147638,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9458696051685257,
+   1.0000000000000009,
+   1.0000000000000024
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.47362477771635675,
+   1.0054019195606745
+  ],
+  "p99_delay_ms": [
+   0.0,
+   10.0,
+   19.0
+  ],
+  "jain_delivery": 0.9993251734295387,
+  "urllc_pkt_loss": 0.05845844111698644,
+  "urllc_slot_miss": 0.1005625,
+  "urllc_res_MHz": 13.999886583200535
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 208.82072970034852,
+  "spectral_eff": 3.883372387867371,
+  "drop_ratio": [
+   0.013052148142972305,
+   0.00043511705084281537,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9869478518570266,
+   0.9995648829491625,
+   0.9999999999999964
+  ],
+  "mean_delay_ms": [
+   0.0,
+   3.716678692945195,
+   6.269172524890168
+  ],
+  "p99_delay_ms": [
+   0.0,
+   37.0,
+   65.0
+  ],
+  "jain_delivery": 0.9999630322196906,
+  "urllc_pkt_loss": 0.014012859229627413,
+  "urllc_slot_miss": 0.02203125,
+  "urllc_res_MHz": 17.04238959192785
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 205.7475987070307,
+  "spectral_eff": 3.82622235271102,
+  "drop_ratio": [
+   0.005204098719228881,
+   0.018561773257883735,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9947959012807708,
+   0.9814382267421247,
+   0.9999999999999926
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.147369371557748,
+   31.214990045274504
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   128.0
+  ],
+  "jain_delivery": 0.999937907284542,
+  "urllc_pkt_loss": 0.0055161606576869925,
+  "urllc_slot_miss": 0.007390625,
+  "urllc_res_MHz": 19.938803232629777
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 205.6785413787263,
+  "spectral_eff": 3.824938115641731,
+  "drop_ratio": [
+   0.0052770634145902755,
+   0.018935348566785977,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9947229365854102,
+   0.9810646514332249,
+   1.0000000000000042
+  ],
+  "mean_delay_ms": [
+   0.0,
+   18.02807045902374,
+   31.193863503040653
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   129.0
+  ],
+  "jain_delivery": 0.9999353036319331,
+  "urllc_pkt_loss": 0.005585719666694228,
+  "urllc_slot_miss": 0.007421875,
+  "urllc_res_MHz": 19.907562975148693
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 178.7286760957518,
+  "spectral_eff": 3.323760081991397,
+  "drop_ratio": [
+   0.0003118007780416262,
+   0.16913713891271562,
+   0.0015199942266575215
+  ],
+  "delivery_ratio": [
+   0.9996881992219584,
+   0.8307905574617644,
+   0.9983931552304727
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.318076463134,
+   83.35291175177517
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   191.0
+  ],
+  "jain_delivery": 0.9929745907963776,
+  "urllc_pkt_loss": 0.0003622318204905091,
+  "urllc_slot_miss": 0.00103125,
+  "urllc_res_MHz": 26.66635865627823
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 177.4910871242481,
+  "spectral_eff": 3.300745035322595,
+  "drop_ratio": [
+   0.000273568640015104,
+   0.17600621419156603,
+   0.0020963589536834473
+  ],
+  "delivery_ratio": [
+   0.999726431359985,
+   0.8239284255981436,
+   0.9978239261222703
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.80585181533722,
+   85.332378326744
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   192.0
+  ],
+  "jain_delivery": 0.9923773327834009,
+  "urllc_pkt_loss": 0.0003123593234664535,
+  "urllc_slot_miss": 0.000875,
+  "urllc_res_MHz": 26.919647401818366
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.0739019286914,
+  "spectral_eff": 3.8694838704241676,
+  "drop_ratio": [
+   0.04689610438197755,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.953103895618027,
+   0.999999999999998,
+   1.0000000000000007
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.47213581092764323,
+   1.0078477403288955
+  ],
+  "p99_delay_ms": [
+   0.0,
+   10.0,
+   19.0
+  ],
+  "jain_delivery": 0.9994958879370269,
+  "urllc_pkt_loss": 0.051333236213207546,
+  "urllc_slot_miss": 0.0998125,
+  "urllc_res_MHz": 14.022156090936111
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 208.91451553832724,
+  "spectral_eff": 3.8851164931298237,
+  "drop_ratio": [
+   0.011289216723582619,
+   0.00015303090779642388,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9887107832764175,
+   0.9998469690922059,
+   1.0000000000000024
+  ],
+  "mean_delay_ms": [
+   0.0,
+   2.8121797508472453,
+   4.837749884241737
+  ],
+  "p99_delay_ms": [
+   0.0,
+   33.0,
+   59.00000000000001
+  ],
+  "jain_delivery": 0.999971843696852,
+  "urllc_pkt_loss": 0.012086205923540212,
+  "urllc_slot_miss": 0.018015625,
+  "urllc_res_MHz": 16.763140761178747
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 207.53173575370997,
+  "spectral_eff": 3.8594013793008974,
+  "drop_ratio": [
+   0.005894727673593691,
+   0.008561516205092469,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9941052723264068,
+   0.991438483794904,
+   1.0000000000000018
+  ],
+  "mean_delay_ms": [
+   0.0,
+   13.982631535479092,
+   23.29831796644331
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   116.0
+  ],
+  "jain_delivery": 0.9999870804941604,
+  "urllc_pkt_loss": 0.0061750025920574115,
+  "urllc_slot_miss": 0.00678125,
+  "urllc_res_MHz": 19.210428221151417
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 208.00150750219143,
+  "spectral_eff": 3.8681375744060045,
+  "drop_ratio": [
+   0.006452478670973801,
+   0.005877508565546304,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9935475213290268,
+   0.9941224914344533,
+   1.0000000000000007
+  ],
+  "mean_delay_ms": [
+   0.0,
+   11.590468204688891,
+   19.267870387208124
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   107.0
+  ],
+  "jain_delivery": 0.9999914286301158,
+  "urllc_pkt_loss": 0.006759035780891746,
+  "urllc_slot_miss": 0.007296875,
+  "urllc_res_MHz": 18.801856524965828
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 178.7560778504347,
+  "spectral_eff": 3.3242696636678297,
+  "drop_ratio": [
+   0.0003152989090342785,
+   0.16897981785704375,
+   0.001529254525533149
+  ],
+  "delivery_ratio": [
+   0.9996847010909656,
+   0.8309435008224095,
+   0.9983811399218169
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.43923312204143,
+   83.59944305589894
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   191.0
+  ],
+  "jain_delivery": 0.9929885824340992,
+  "urllc_pkt_loss": 0.00037010642528378105,
+  "urllc_slot_miss": 0.001015625,
+  "urllc_res_MHz": 26.67888631090977
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 177.16450593714475,
+  "spectral_eff": 3.294671709335209,
+  "drop_ratio": [
+   0.00026238107471351875,
+   0.17781427610437292,
+   0.0021700414212460642
+  ],
+  "delivery_ratio": [
+   0.9997376189252865,
+   0.8221155323513377,
+   0.9977470376085753
+  ],
+  "mean_delay_ms": [
+   0.0,
+   35.09350090906046,
+   86.295765996635
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   192.0
+  ],
+  "jain_delivery": 0.9922122132247116,
+  "urllc_pkt_loss": 0.00029923498214433364,
+  "urllc_slot_miss": 0.000859375,
+  "urllc_res_MHz": 27.005259895571616
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.16696046479666,
+  "spectral_eff": 3.871214450286067,
+  "drop_ratio": [
+   0.04307944191078374,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9569205580892182,
+   0.9999999999999983,
+   1.0000000000000018
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.5307217536499486,
+   1.1281120428624218
+  ],
+  "p99_delay_ms": [
+   0.0,
+   11.0,
+   21.0
+  ],
+  "jain_delivery": 0.9995756673060084,
+  "urllc_pkt_loss": 0.048245078700112735,
+  "urllc_slot_miss": 0.09990625,
+  "urllc_res_MHz": 14.000428961775444
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 208.91472511457692,
+  "spectral_eff": 3.8851203905523755,
+  "drop_ratio": [
+   0.010505857190385099,
+   0.0002579235796995703,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9894941428096139,
+   0.9997420764202931,
+   0.9999999999999996
+  ],
+  "mean_delay_ms": [
+   0.0,
+   2.917769195941465,
+   5.02249848399712
+  ],
+  "p99_delay_ms": [
+   0.0,
+   33.0,
+   61.0
+  ],
+  "jain_delivery": 0.9999758878956884,
+  "urllc_pkt_loss": 0.01131318221966735,
+  "urllc_slot_miss": 0.015265625,
+  "urllc_res_MHz": 16.749275780557372
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 207.97938939246833,
+  "spectral_eff": 3.8677262509866592,
+  "drop_ratio": [
+   0.006408305706015393,
+   0.006006303940358369,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.993591694293984,
+   0.9939936960596532,
+   1.0000000000000009
+  ],
+  "mean_delay_ms": [
+   0.0,
+   11.805595615726977,
+   19.51520743281489
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   108.0
+  ],
+  "jain_delivery": 0.9999913392456169,
+  "urllc_pkt_loss": 0.006799721238990318,
+  "urllc_slot_miss": 0.006921875,
+  "urllc_res_MHz": 18.83893347509054
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 208.222309494839,
+  "spectral_eff": 3.87224375851265,
+  "drop_ratio": [
+   0.006856540595699802,
+   0.004596759571946078,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9931434594042997,
+   0.9954032404280713,
+   1.0000000000000009
+  ],
+  "mean_delay_ms": [
+   0.0,
+   10.01762428457653,
+   16.690139712021157
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   102.00000000000001
+  ],
+  "jain_delivery": 0.9999917987926036,
+  "urllc_pkt_loss": 0.007169827664274099,
+  "urllc_slot_miss": 0.007328125,
+  "urllc_res_MHz": 18.523302144764557
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 177.48358405457367,
+  "spectral_eff": 3.300605503133239,
+  "drop_ratio": [
+   0.0002890331660310092,
+   0.176028160931702,
+   0.002236394909431012
+  ],
+  "delivery_ratio": [
+   0.9997109668339693,
+   0.8238928650961549,
+   0.9976717145338535
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.81596104203252,
+   85.4221506585135
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   193.0
+  ],
+  "jain_delivery": 0.992380319867227,
+  "urllc_pkt_loss": 0.00034779504503617723,
+  "urllc_slot_miss": 0.000984375,
+  "urllc_res_MHz": 26.916039848612314
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 176.85535097475739,
+  "spectral_eff": 3.2889224532808403,
+  "drop_ratio": [
+   0.0002716725779738087,
+   0.17951830403732022,
+   0.002643831754126703
+  ],
+  "delivery_ratio": [
+   0.9997283274220264,
+   0.8204125934947434,
+   0.9972744521158458
+  ],
+  "mean_delay_ms": [
+   0.0,
+   35.05613298879547,
+   86.34231314603667
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   193.0
+  ],
+  "jain_delivery": 0.9920712244797562,
+  "urllc_pkt_loss": 0.00030973445520202954,
+  "urllc_slot_miss": 0.000859375,
+  "urllc_res_MHz": 27.045656533794446
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 208.1456737576788,
+  "spectral_eff": 3.8708185881953217,
+  "drop_ratio": [
+   0.043952485691528854,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9560475143084938,
+   0.9999999999999957,
+   0.9999999999999961
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.5180941633811275,
+   1.0781724696665749
+  ],
+  "p99_delay_ms": [
+   0.0,
+   11.0,
+   20.0
+  ],
+  "jain_delivery": 0.9995580409062425,
+  "urllc_pkt_loss": 0.04682108766666273,
+  "urllc_slot_miss": 0.093890625,
+  "urllc_res_MHz": 14.021674932617284
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 208.9077545833397,
+  "spectral_eff": 3.88499076181018,
+  "drop_ratio": [
+   0.01067617508258707,
+   0.00027356999985724863,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9893238249174233,
+   0.9997264300001522,
+   0.9999999999999982
+  ],
+  "mean_delay_ms": [
+   0.0,
+   3.021661021209189,
+   5.149721813291024
+  ],
+  "p99_delay_ms": [
+   0.0,
+   34.0,
+   60.0
+  ],
+  "jain_delivery": 0.999975122707183,
+  "urllc_pkt_loss": 0.01110844249504228,
+  "urllc_slot_miss": 0.0154375,
+  "urllc_res_MHz": 16.766914228692343
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 207.59618545443158,
+  "spectral_eff": 3.8605999297922575,
+  "drop_ratio": [
+   0.005976222950335928,
+   0.0081926138010666,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.994023777049662,
+   0.9918073861989367,
+   1.000000000000004
+  ],
+  "mean_delay_ms": [
+   0.0,
+   13.545090729933984,
+   22.481400405778707
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   114.0
+  ],
+  "jain_delivery": 0.9999879144162674,
+  "urllc_pkt_loss": 0.006080507334538148,
+  "urllc_slot_miss": 0.00659375,
+  "urllc_res_MHz": 19.100189055059502
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 208.12363368523663,
+  "spectral_eff": 3.8704087160103553,
+  "drop_ratio": [
+   0.0066293058902423384,
+   0.005175440022246203,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9933706941097586,
+   0.9948245599777662,
+   0.9999999999999972
+  ],
+  "mean_delay_ms": [
+   0.0,
+   10.95091002215024,
+   18.141548497725573
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   104.00000000000001
+  ],
+  "jain_delivery": 0.9999918419227767,
+  "urllc_pkt_loss": 0.006934901954608153,
+  "urllc_slot_miss": 0.007390625,
+  "urllc_res_MHz": 18.633889372740633
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 177.64192633184032,
+  "spectral_eff": 3.3035501438700656,
+  "drop_ratio": [
+   0.0002808608666356082,
+   0.1751548533853194,
+   0.0020197091841674063
+  ],
+  "delivery_ratio": [
+   0.9997191391333642,
+   0.824765300237328,
+   0.9978875595946113
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.766584290919795,
+   85.23089998102327
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   192.0
+  ],
+  "jain_delivery": 0.9924519380349602,
+  "urllc_pkt_loss": 0.0002808609042933658,
+  "urllc_slot_miss": 0.0008125,
+  "urllc_res_MHz": 26.88935274078843
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.7,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 177.01496073447635,
+  "spectral_eff": 3.2918906649838466,
+  "drop_ratio": [
+   0.00026458015257330484,
+   0.17864099750349643,
+   0.002416307141982396
+  ],
+  "delivery_ratio": [
+   0.9997354198474264,
+   0.8212918517267299,
+   0.9975040084727469
+  ],
+  "mean_delay_ms": [
+   0.0,
+   35.01364514005402,
+   86.16124873065485
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   193.0
+  ],
+  "jain_delivery": 0.9921446632121718,
+  "urllc_pkt_loss": 0.0003031722845409696,
+  "urllc_slot_miss": 0.00084375,
+  "urllc_res_MHz": 27.018794641043858
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "Reactive",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 202.62104377493398,
+  "spectral_eff": 4.306375782440236,
+  "drop_ratio": [
+   0.2704514123250052,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.7295485876749902,
+   0.9999883766165228,
+   0.9999999999999996
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.8184908021695575,
+   0.5664180069699444
+  ],
+  "p99_delay_ms": [
+   0.0,
+   4.0,
+   8.0
+  ],
+  "jain_delivery": 0.9807439364668157,
+  "urllc_pkt_loss": 0.2777425607952301,
+  "urllc_slot_miss": 0.230640625,
+  "urllc_res_MHz": 12.392094970155997
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "MaxWeight",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 202.62104377493375,
+  "spectral_eff": 4.306375782440232,
+  "drop_ratio": [
+   0.27045141232500336,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.7295485876749924,
+   0.9999883766165212,
+   1.0000000000000007
+  ],
+  "mean_delay_ms": [
+   0.0,
+   0.748421252553909,
+   1.83870702315387
+  ],
+  "p99_delay_ms": [
+   0.0,
+   2.0,
+   43.0
+  ],
+  "jain_delivery": 0.9807439364668161,
+  "urllc_pkt_loss": 0.2777425607952301,
+  "urllc_slot_miss": 0.230640625,
+  "urllc_res_MHz": 12.39209497015606
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "FP-norm",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 206.21884848673446,
+  "spectral_eff": 4.3828411820462945,
+  "drop_ratio": [
+   0.0423240175588732,
+   0.0015198810640752497,
+   0.35464119404491745
+  ],
+  "delivery_ratio": [
+   0.9576759824411272,
+   0.998480118935924,
+   0.643030760770762
+  ],
+  "mean_delay_ms": [
+   0.0,
+   6.071241088410352,
+   178.94053677662814
+  ],
+  "p99_delay_ms": [
+   0.0,
+   46.0,
+   200.0
+  ],
+  "jain_delivery": 0.9674899200899691,
+  "urllc_pkt_loss": 0.04623442960956397,
+  "urllc_slot_miss": 0.08965625,
+  "urllc_res_MHz": 9.224716896728749
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 207.0091046897448,
+  "spectral_eff": 4.399636773023246,
+  "drop_ratio": [
+   0.08237313139142431,
+   0.001109372078543338,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9176268686085743,
+   0.9988906279214452,
+   0.9999999999999996
+  ],
+  "mean_delay_ms": [
+   0.0,
+   5.107919428826411,
+   8.487949923006918
+  ],
+  "p99_delay_ms": [
+   0.0,
+   45.0,
+   78.0
+  ],
+  "jain_delivery": 0.9984282625049152,
+  "urllc_pkt_loss": 0.09146222223972135,
+  "urllc_slot_miss": 0.20915625,
+  "urllc_res_MHz": 10.691195284971341
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 201.87540920887426,
+  "spectral_eff": 4.290528550691708,
+  "drop_ratio": [
+   0.016069772573583583,
+   0.03859176413216184,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9839302274264161,
+   0.9614082358678435,
+   1.0000000000000044
+  ],
+  "mean_delay_ms": [
+   0.0,
+   21.709254457908244,
+   39.92537885884441
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   143.00000000000003
+  ],
+  "jain_delivery": 0.9997401485660009,
+  "urllc_pkt_loss": 0.016963211158839964,
+  "urllc_slot_miss": 0.020375,
+  "urllc_res_MHz": 14.348606700062685
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 189.16926857776988,
+  "spectral_eff": 4.020480507888975,
+  "drop_ratio": [
+   0.007970968166059604,
+   0.11022094802900952,
+   0.0002585799959811228
+  ],
+  "delivery_ratio": [
+   0.9920290318339413,
+   0.8897659528135415,
+   0.9997184988521441
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.450040961172192,
+   64.37223319260875
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   174.00000000000003
+  ],
+  "jain_delivery": 0.997284750113848,
+  "urllc_pkt_loss": 0.00835101838326489,
+  "urllc_slot_miss": 0.009171875,
+  "urllc_res_MHz": 17.63166666257593
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 188.88266178271545,
+  "spectral_eff": 4.014389153613473,
+  "drop_ratio": [
+   0.007946650502430501,
+   0.11181608442262198,
+   0.0003261427719083913
+  ],
+  "delivery_ratio": [
+   0.9920533494975683,
+   0.8881729358383732,
+   0.9996534359033716
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.180353835974575,
+   64.48980193451021
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   175.00000000000003
+  ],
+  "jain_delivery": 0.997201292738384,
+  "urllc_pkt_loss": 0.008333956739546134,
+  "urllc_slot_miss": 0.00925,
+  "urllc_res_MHz": 17.663759423194136
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 142.32239527399992,
+  "spectral_eff": 3.0248275543759706,
+  "drop_ratio": [
+   0.00030618637394327024,
+   0.36928383283738114,
+   0.050103110981306
+  ],
+  "delivery_ratio": [
+   0.9996938136260565,
+   0.62995260576794,
+   0.9484345083028204
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.51807477199448,
+   141.4034999986138
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9650417557448204,
+  "urllc_pkt_loss": 0.0003556696498294492,
+  "urllc_slot_miss": 0.00103125,
+  "urllc_res_MHz": 26.575724031874277
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 141.23836570835087,
+  "spectral_eff": 3.0017882955606536,
+  "drop_ratio": [
+   0.00027923981812570745,
+   0.3752593456855714,
+   0.052543996286268636
+  ],
+  "delivery_ratio": [
+   0.9997207601818744,
+   0.6239924362911328,
+   0.9460512342750723
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.68776050852881,
+   142.7057634094475
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9638363295188174,
+  "urllc_pkt_loss": 0.00032023392825972544,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.757789684206802
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 206.8870461509097,
+  "spectral_eff": 4.397042620284287,
+  "drop_ratio": [
+   0.09009889806222975,
+   0.0007411597016131437,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9099011019377687,
+   0.999258840298384,
+   1.0000000000000069
+  ],
+  "mean_delay_ms": [
+   0.0,
+   4.764544573204434,
+   7.940951463553645
+  ],
+  "p99_delay_ms": [
+   0.0,
+   43.0,
+   73.0
+  ],
+  "jain_delivery": 0.9981008882608254,
+  "urllc_pkt_loss": 0.09914652408382255,
+  "urllc_slot_miss": 0.206671875,
+  "urllc_res_MHz": 10.644410546426899
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 202.27660145486095,
+  "spectral_eff": 4.299055229559966,
+  "drop_ratio": [
+   0.018579953245433104,
+   0.03602422421200412,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9814200467545661,
+   0.9639757757879922,
+   0.9999999999999992
+  ],
+  "mean_delay_ms": [
+   0.0,
+   21.465561753876496,
+   39.154805388154635
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   141.0
+  ],
+  "jain_delivery": 0.9997755913560133,
+  "urllc_pkt_loss": 0.01978888184549238,
+  "urllc_slot_miss": 0.027828125,
+  "urllc_res_MHz": 14.22277719799455
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 186.88719289834094,
+  "spectral_eff": 3.9719787567554423,
+  "drop_ratio": [
+   0.006956832624666233,
+   0.12301259290217453,
+   0.0002864935671803371
+  ],
+  "delivery_ratio": [
+   0.9930431673753329,
+   0.8769582056057212,
+   0.9996727051576917
+  ],
+  "mean_delay_ms": [
+   0.0,
+   30.60112847739947,
+   68.59325181103485
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   178.0
+  ],
+  "jain_delivery": 0.9965416416048962,
+  "urllc_pkt_loss": 0.007339131667329446,
+  "urllc_slot_miss": 0.009078125,
+  "urllc_res_MHz": 18.161983209223234
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 186.97183537379345,
+  "spectral_eff": 3.973777692836629,
+  "drop_ratio": [
+   0.007071726051339162,
+   0.1225272832722326,
+   0.00035933915031543135
+  ],
+  "delivery_ratio": [
+   0.9929282739486613,
+   0.8774456110229807,
+   0.9996021750103778
+  ],
+  "mean_delay_ms": [
+   0.0,
+   30.187102328781812,
+   68.0172076859986
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   179.0
+  ],
+  "jain_delivery": 0.9965755852529538,
+  "urllc_pkt_loss": 0.007452001002699677,
+  "urllc_slot_miss": 0.009203125,
+  "urllc_res_MHz": 18.11772003623059
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 144.695747477089,
+  "spectral_eff": 3.0752692373333272,
+  "drop_ratio": [
+   0.00032961937104861996,
+   0.3563047313368229,
+   0.04260789935569279
+  ],
+  "delivery_ratio": [
+   0.9996703806289514,
+   0.642936239430657,
+   0.9559547450026957
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.269003906432545,
+   139.30463338157907
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9674553636236338,
+  "urllc_pkt_loss": 0.000384543200738113,
+  "urllc_slot_miss": 0.001140625,
+  "urllc_res_MHz": 26.171899906874028
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 142.931553309774,
+  "spectral_eff": 3.0377742027796284,
+  "drop_ratio": [
+   0.00028320161355648883,
+   0.3660167862175858,
+   0.04645621840764555
+  ],
+  "delivery_ratio": [
+   0.9997167983864435,
+   0.6332342571288361,
+   0.9521448825444356
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.588242609433046,
+   141.42818770429642
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9655719387298999,
+  "urllc_pkt_loss": 0.00032679609892078543,
+  "urllc_slot_miss": 0.00096875,
+  "urllc_res_MHz": 26.469683834192438
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 207.19123038086119,
+  "spectral_eff": 4.403507553920294,
+  "drop_ratio": [
+   0.07769856416954253,
+   0.0007309588235352059,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9223014358304663,
+   0.9992690411764594,
+   0.9999999999999979
+  ],
+  "mean_delay_ms": [
+   0.0,
+   4.5618922243916815,
+   7.664989561719334
+  ],
+  "p99_delay_ms": [
+   0.0,
+   43.0,
+   72.00000000000001
+  ],
+  "jain_delivery": 0.9986005775330437,
+  "urllc_pkt_loss": 0.0865537185852485,
+  "urllc_slot_miss": 0.207578125,
+  "urllc_res_MHz": 10.665686294681898
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 203.83929596579748,
+  "spectral_eff": 4.33226772156906,
+  "drop_ratio": [
+   0.016176430345999568,
+   0.027672475015908422,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9838235696540004,
+   0.9723275249840957,
+   0.9999999999999964
+  ],
+  "mean_delay_ms": [
+   0.0,
+   20.202926670974463,
+   35.95205536114978
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   137.0
+  ],
+  "jain_delivery": 0.9998673222782002,
+  "urllc_pkt_loss": 0.0171640135810684,
+  "urllc_slot_miss": 0.022234375,
+  "urllc_res_MHz": 13.823083359905777
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 191.09898176849688,
+  "spectral_eff": 4.061493376033278,
+  "drop_ratio": [
+   0.008073881111162067,
+   0.09949456164571452,
+   0.00016505974296630155
+  ],
+  "delivery_ratio": [
+   0.9919261188888384,
+   0.9004924340079562,
+   0.999815180161212
+  ],
+  "mean_delay_ms": [
+   0.0,
+   28.614915825884882,
+   61.17843927639022
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   169.0
+  ],
+  "jain_delivery": 0.9978185968942083,
+  "urllc_pkt_loss": 0.008450763377313,
+  "urllc_slot_miss": 0.008515625,
+  "urllc_res_MHz": 17.220129678680042
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 193.25799433331855,
+  "spectral_eff": 4.1073796238282485,
+  "drop_ratio": [
+   0.008964539330441354,
+   0.08739937994255925,
+   0.00014713893283134632
+  ],
+  "delivery_ratio": [
+   0.9910354606695596,
+   0.9126003466701084,
+   0.9998528610671644
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.311529362897556,
+   57.134876571848636
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   166.0
+  ],
+  "jain_delivery": 0.9983606503323011,
+  "urllc_pkt_loss": 0.009344531021349366,
+  "urllc_slot_miss": 0.009109375,
+  "urllc_res_MHz": 16.669844408602426
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 144.6488055949385,
+  "spectral_eff": 3.074271565123625,
+  "drop_ratio": [
+   0.00032856821434541994,
+   0.3565613103400977,
+   0.04245502045881057
+  ],
+  "delivery_ratio": [
+   0.9996714317856544,
+   0.6426719524688869,
+   0.9560873243539593
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.30743218755286,
+   139.51313422956656
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9673930766726809,
+  "urllc_pkt_loss": 0.0003897929372669609,
+  "urllc_slot_miss": 0.001140625,
+  "urllc_res_MHz": 26.18075762878582
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 142.359936930075,
+  "spectral_eff": 3.025625440299083,
+  "drop_ratio": [
+   0.0002672493476748513,
+   0.36915489749517916,
+   0.047544727441832454
+  ],
+  "delivery_ratio": [
+   0.999732750652325,
+   0.6300874018366084,
+   0.951031725505175
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.69905238203702,
+   142.23560320712733
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9649396850891839,
+  "urllc_pkt_loss": 0.00030973445520202954,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.567100524692627
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 207.20278146825785,
+  "spectral_eff": 4.403753053213452,
+  "drop_ratio": [
+   0.07634189163266124,
+   0.0008504945283352915,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9236581083673365,
+   0.9991495054716736,
+   1.0000000000000022
+  ],
+  "mean_delay_ms": [
+   0.0,
+   4.574652448088964,
+   7.705887132801214
+  ],
+  "p99_delay_ms": [
+   0.0,
+   43.0,
+   73.0
+  ],
+  "jain_delivery": 0.9986524069147074,
+  "urllc_pkt_loss": 0.08879929338546322,
+  "urllc_slot_miss": 0.228734375,
+  "urllc_res_MHz": 10.62572606532529
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 203.96828356446787,
+  "spectral_eff": 4.3350091400357735,
+  "drop_ratio": [
+   0.015389857383598179,
+   0.027062738651534107,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9846101426164027,
+   0.972937261348469,
+   0.99999999999999
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.946793180432167,
+   35.41694222732569
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   136.0
+  ],
+  "jain_delivery": 0.9998736315260671,
+  "urllc_pkt_loss": 0.016400176916121022,
+  "urllc_slot_miss": 0.018984375,
+  "urllc_res_MHz": 13.744634423743074
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 193.17402244855737,
+  "spectral_eff": 4.105594940045141,
+  "drop_ratio": [
+   0.008912123278036487,
+   0.08787307399402026,
+   0.0001247895297576782
+  ],
+  "delivery_ratio": [
+   0.9910878767219632,
+   0.9121263921192245,
+   0.9998752104702427
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.45682676501652,
+   57.21428079163653
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   165.0
+  ],
+  "jain_delivery": 0.9983401934205766,
+  "urllc_pkt_loss": 0.009423277069282086,
+  "urllc_slot_miss": 0.008578125,
+  "urllc_res_MHz": 16.680563375284194
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 194.87561122381834,
+  "spectral_eff": 4.141759400344711,
+  "drop_ratio": [
+   0.009629155644643322,
+   0.07832730153339999,
+   0.00015587706941860523
+  ],
+  "delivery_ratio": [
+   0.9903708443553569,
+   0.9216726776921397,
+   0.9998441229305784
+  ],
+  "mean_delay_ms": [
+   0.0,
+   26.334387035761747,
+   53.95569677726439
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   163.0
+  ],
+  "jain_delivery": 0.9987137875622807,
+  "urllc_pkt_loss": 0.010016497297041904,
+  "urllc_slot_miss": 0.009125,
+  "urllc_res_MHz": 16.23750636641076
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 143.06717718562513,
+  "spectral_eff": 3.0406566643621225,
+  "drop_ratio": [
+   0.000299343288362479,
+   0.3652055457773298,
+   0.04772436442818595
+  ],
+  "delivery_ratio": [
+   0.9997006567116378,
+   0.6340247855992666,
+   0.9508055855178161
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.47012111748151,
+   140.77180177635708
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9658110544810375,
+  "urllc_pkt_loss": 0.00036091938635829715,
+  "urllc_slot_miss": 0.00109375,
+  "urllc_res_MHz": 26.449373230197548
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 142.14966248997627,
+  "spectral_eff": 3.021156404212618,
+  "drop_ratio": [
+   0.00027791853792856355,
+   0.3702676231051717,
+   0.049643236289413695
+  ],
+  "delivery_ratio": [
+   0.9997220814620718,
+   0.6289763740571731,
+   0.9489385936866616
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.62887646366193,
+   141.86089727253773
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9648002696621836,
+  "urllc_pkt_loss": 0.00032023392825972544,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.603587443542388
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 207.2755849504827,
+  "spectral_eff": 4.405300371038341,
+  "drop_ratio": [
+   0.07295362696875511,
+   0.00090496518676525,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9270463730312656,
+   0.9990950348132384,
+   1.0000000000000002
+  ],
+  "mean_delay_ms": [
+   0.0,
+   4.868547015995665,
+   8.121217888029959
+  ],
+  "p99_delay_ms": [
+   0.0,
+   44.0,
+   74.0
+  ],
+  "jain_delivery": 0.9987735583787922,
+  "urllc_pkt_loss": 0.07861217965123375,
+  "urllc_slot_miss": 0.194171875,
+  "urllc_res_MHz": 10.674474322859114
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 203.6180492345542,
+  "spectral_eff": 4.327565487548252,
+  "drop_ratio": [
+   0.015428426468616484,
+   0.02900225863524298,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9845715735313959,
+   0.9709977413647611,
+   0.9999999999999967
+  ],
+  "mean_delay_ms": [
+   0.0,
+   20.2989294502565,
+   36.22962869355392
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   137.0
+  ],
+  "jain_delivery": 0.9998553889902316,
+  "urllc_pkt_loss": 0.015880452999765073,
+  "urllc_slot_miss": 0.018875,
+  "urllc_res_MHz": 13.846791452441957
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 191.5563591077765,
+  "spectral_eff": 4.071214176304638,
+  "drop_ratio": [
+   0.008287359099990633,
+   0.09693040883356063,
+   0.00016816599142432126
+  ],
+  "delivery_ratio": [
+   0.9917126409000063,
+   0.9030609511059327,
+   0.9998173946276984
+  ],
+  "mean_delay_ms": [
+   0.0,
+   28.25423915936198,
+   60.054903715064555
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   169.0
+  ],
+  "jain_delivery": 0.9979410749611747,
+  "urllc_pkt_loss": 0.008372017329380282,
+  "urllc_slot_miss": 0.008265625,
+  "urllc_res_MHz": 17.07857344702062
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 194.03339100722457,
+  "spectral_eff": 4.123859400045385,
+  "drop_ratio": [
+   0.009275755339214462,
+   0.0830519022725939,
+   0.00015022664003822245
+  ],
+  "delivery_ratio": [
+   0.9907242446607862,
+   0.916948097727407,
+   0.9998497733599625
+  ],
+  "mean_delay_ms": [
+   0.0,
+   26.75708623047991,
+   55.41690258126089
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   165.0
+  ],
+  "jain_delivery": 0.9985354641722265,
+  "urllc_pkt_loss": 0.00965032817415476,
+  "urllc_slot_miss": 0.009140625,
+  "urllc_res_MHz": 16.44746821667417
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 143.19797272743472,
+  "spectral_eff": 3.0434365076755623,
+  "drop_ratio": [
+   0.00029136033969008227,
+   0.3645069864167785,
+   0.046654658055858056
+  ],
+  "delivery_ratio": [
+   0.9997086396603099,
+   0.6347219704279062,
+   0.9518689807707884
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.49619780850621,
+   140.90461325061014
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9659082964490394,
+  "urllc_pkt_loss": 0.0002913603773510617,
+  "urllc_slot_miss": 0.000890625,
+  "urllc_res_MHz": 26.42685724248791
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.8,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 142.283735189434,
+  "spectral_eff": 3.0240058981016755,
+  "drop_ratio": [
+   0.00027106213635807286,
+   0.36955622410109795,
+   0.048553836321118024
+  ],
+  "delivery_ratio": [
+   0.9997289378636416,
+   0.6296909245863764,
+   0.950039352498245
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.652492585967416,
+   141.98589194276272
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9649023662217628,
+  "urllc_pkt_loss": 0.0003149841917308775,
+  "urllc_slot_miss": 0.0009375,
+  "urllc_res_MHz": 26.580471186766207
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "Reactive",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 198.01301228300346,
+  "spectral_eff": 4.734494640433729,
+  "drop_ratio": [
+   0.4594331645853214,
+   0.0,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.5405668354146799,
+   0.9999870153889358,
+   0.9999999999999984
+  ],
+  "mean_delay_ms": [
+   0.0,
+   2.839785693735087,
+   4.0446098877503776
+  ],
+  "p99_delay_ms": [
+   0.0,
+   27.0,
+   55.0
+  ],
+  "jain_delivery": 0.9386109102518648,
+  "urllc_pkt_loss": 0.4665230863726027,
+  "urllc_slot_miss": 0.412296875,
+  "urllc_res_MHz": 8.29746951771807
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "MaxWeight",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 197.9566835752669,
+  "spectral_eff": 4.7331478200313395,
+  "drop_ratio": [
+   0.45644076728427685,
+   0.0,
+   0.027263826857501575
+  ],
+  "delivery_ratio": [
+   0.5435592327157241,
+   0.9999870153889315,
+   0.972736173142497
+  ],
+  "mean_delay_ms": [
+   0.0,
+   1.5513446751825424,
+   15.470062863671528
+  ],
+  "p99_delay_ms": [
+   0.0,
+   14.0,
+   184.0
+  ],
+  "jain_delivery": 0.9415218821376298,
+  "urllc_pkt_loss": 0.46361866963801757,
+  "urllc_slot_miss": 0.408171875,
+  "urllc_res_MHz": 8.336415062086289
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "FP-norm",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 200.85777997324593,
+  "spectral_eff": 4.802513086431018,
+  "drop_ratio": [
+   0.06970363115826067,
+   0.025700033128882145,
+   0.42608905635278427
+  ],
+  "delivery_ratio": [
+   0.9302963688417442,
+   0.9742999668711282,
+   0.571582898462902
+  ],
+  "mean_delay_ms": [
+   0.0,
+   20.746384134347895,
+   183.72253707638075
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9544238751309096,
+  "urllc_pkt_loss": 0.07638760379713443,
+  "urllc_slot_miss": 0.15371875,
+  "urllc_res_MHz": 8.199748352647777
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 201.63273172334874,
+  "spectral_eff": 4.821042196539261,
+  "drop_ratio": [
+   0.11386929599007786,
+   0.02669853143073788,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8861307040099249,
+   0.9733014685692586,
+   1.000000000000004
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.799459671097612,
+   35.04305814846799
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   135.0
+  ],
+  "jain_delivery": 0.9974043998042827,
+  "urllc_pkt_loss": 0.12781271039959682,
+  "urllc_slot_miss": 0.32065625,
+  "urllc_res_MHz": 8.463879925905896
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 186.0112050894587,
+  "spectral_eff": 4.447531217281795,
+  "drop_ratio": [
+   0.01848676436249438,
+   0.126316331340241,
+   0.000363769019696004
+  ],
+  "delivery_ratio": [
+   0.9815132356375065,
+   0.8736570893723069,
+   0.9995978181261792
+  ],
+  "mean_delay_ms": [
+   0.0,
+   30.87496498224378,
+   69.62286347874738
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   180.0
+  ],
+  "jain_delivery": 0.9965978609625018,
+  "urllc_pkt_loss": 0.019435837063927354,
+  "urllc_slot_miss": 0.021828125,
+  "urllc_res_MHz": 13.057343536067448
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 168.07795137958777,
+  "spectral_eff": 4.018746802580933,
+  "drop_ratio": [
+   0.009155229235915628,
+   0.22684551785801144,
+   0.008331059112844126
+  ],
+  "delivery_ratio": [
+   0.990844770764085,
+   0.7730284411400435,
+   0.9915289887867405
+  ],
+  "mean_delay_ms": [
+   0.0,
+   38.88058093311201,
+   102.1476523132377
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   198.0
+  ],
+  "jain_delivery": 0.9876178471565196,
+  "urllc_pkt_loss": 0.009562395087296557,
+  "urllc_slot_miss": 0.009890625,
+  "urllc_res_MHz": 16.780945584655896
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 167.82052551303468,
+  "spectral_eff": 4.012591745539718,
+  "drop_ratio": [
+   0.009175473896164577,
+   0.2282426511027148,
+   0.009571153319873306
+  ],
+  "delivery_ratio": [
+   0.9908245261038343,
+   0.7716343576155618,
+   0.9902916659236072
+  ],
+  "mean_delay_ms": [
+   0.0,
+   38.877915263428335,
+   102.31018876689936
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   198.0
+  ],
+  "jain_delivery": 0.9875082111103674,
+  "urllc_pkt_loss": 0.009600455677130705,
+  "urllc_slot_miss": 0.00996875,
+  "urllc_res_MHz": 16.810119699433177
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 112.06206546040157,
+  "spectral_eff": 2.679405975400868,
+  "drop_ratio": [
+   0.00030618637394327024,
+   0.5341548974310625,
+   0.16631862080905108
+  ],
+  "delivery_ratio": [
+   0.9996938136260565,
+   0.46500622804222774,
+   0.8314744305227555
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.7038479563838,
+   170.53605583553343
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.921605490739451,
+  "urllc_pkt_loss": 0.0003556696498294492,
+  "urllc_slot_miss": 0.00103125,
+  "urllc_res_MHz": 26.497126724775157
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 111.07057279869575,
+  "spectral_eff": 2.6556993682503918,
+  "drop_ratio": [
+   0.00027923981812570745,
+   0.5395117740055015,
+   0.17216977087959728
+  ],
+  "delivery_ratio": [
+   0.9997207601818744,
+   0.45964935146780006,
+   0.8256935786624839
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.71618454663801,
+   171.22663487146207
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.919691129837701,
+  "urllc_pkt_loss": 0.00032023392825972544,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.66741082757053
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 201.70057771998603,
+  "spectral_eff": 4.822664395523815,
+  "drop_ratio": [
+   0.12061909561047973,
+   0.025407971408707042,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8793809043895208,
+   0.9745920285912983,
+   0.9999999999999982
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.721414064795162,
+   34.7484467878815
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   135.0
+  ],
+  "jain_delivery": 0.997030427390166,
+  "urllc_pkt_loss": 0.13416751646776728,
+  "urllc_slot_miss": 0.3090625,
+  "urllc_res_MHz": 8.404934150369918
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 186.57831277771407,
+  "spectral_eff": 4.461090772179917,
+  "drop_ratio": [
+   0.02128849384000959,
+   0.12278762163878723,
+   0.0002850100013782083
+  ],
+  "delivery_ratio": [
+   0.9787115061599891,
+   0.8771833612700426,
+   0.999674394502793
+  ],
+  "mean_delay_ms": [
+   0.0,
+   30.5809642238459,
+   68.5192378372699
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   178.0
+  ],
+  "jain_delivery": 0.9968519102362983,
+  "urllc_pkt_loss": 0.02258042924470728,
+  "urllc_slot_miss": 0.02978125,
+  "urllc_res_MHz": 12.924986595516337
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 164.8096071101669,
+  "spectral_eff": 3.9406006330526915,
+  "drop_ratio": [
+   0.008005850508601631,
+   0.24506292964523518,
+   0.01058156942363079
+  ],
+  "delivery_ratio": [
+   0.9919941494913976,
+   0.7547846279391186,
+   0.9892545147527049
+  ],
+  "mean_delay_ms": [
+   0.0,
+   40.44560904262433,
+   108.45127774875336
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   198.0
+  ],
+  "jain_delivery": 0.9853560504956282,
+  "urllc_pkt_loss": 0.008425827128800974,
+  "urllc_slot_miss": 0.009859375,
+  "urllc_res_MHz": 17.40617989782521
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 165.0278509420559,
+  "spectral_eff": 3.9458188469492073,
+  "drop_ratio": [
+   0.008113291852131674,
+   0.24382173079380778,
+   0.011261246052242838
+  ],
+  "delivery_ratio": [
+   0.9918867081478687,
+   0.7560288414626847,
+   0.9885774765462277
+  ],
+  "mean_delay_ms": [
+   0.0,
+   40.321018984731765,
+   107.92487685855063
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   199.0
+  ],
+  "jain_delivery": 0.985559736428656,
+  "urllc_pkt_loss": 0.008532134293510145,
+  "urllc_slot_miss": 0.00996875,
+  "urllc_res_MHz": 17.350145065916156
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 114.08731681587827,
+  "spectral_eff": 2.7278297712791484,
+  "drop_ratio": [
+   0.00032961937104861996,
+   0.5232596770766289,
+   0.1529182036408465
+  ],
+  "delivery_ratio": [
+   0.9996703806289514,
+   0.4759014483966684,
+   0.844900758952933
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.68408714898647,
+   169.39846849564063
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9253402721503835,
+  "urllc_pkt_loss": 0.000384543200738113,
+  "urllc_slot_miss": 0.001140625,
+  "urllc_res_MHz": 26.148032451263862
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 112.38578206410678,
+  "spectral_eff": 2.687146045144725,
+  "drop_ratio": [
+   0.00028320161355648883,
+   0.5324662188329348,
+   0.16237483235259426
+  ],
+  "delivery_ratio": [
+   0.9997167983864435,
+   0.4666949066403636,
+   0.8354888378162093
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.7049452977598,
+   170.63023114057378
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9221885292169065,
+  "urllc_pkt_loss": 0.00032679609892078543,
+  "urllc_slot_miss": 0.00096875,
+  "urllc_res_MHz": 26.439824806897786
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 202.299314463317,
+  "spectral_eff": 4.8369802016905314,
+  "drop_ratio": [
+   0.1028331607835715,
+   0.02449135072213447,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8971668392164326,
+   0.9755086492778668,
+   1.0000000000000047
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.61669713459499,
+   34.53141314136632
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   134.0
+  ],
+  "jain_delivery": 0.9979065524506604,
+  "urllc_pkt_loss": 0.11556113777539789,
+  "urllc_slot_miss": 0.305453125,
+  "urllc_res_MHz": 8.413023761469113
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 188.82658549480888,
+  "spectral_eff": 4.514847012775386,
+  "drop_ratio": [
+   0.018609065986149566,
+   0.11067412903650467,
+   0.00023693981559490406
+  ],
+  "delivery_ratio": [
+   0.981390934013851,
+   0.8893030454481237,
+   0.9997318380518241
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.660336733825012,
+   64.92463155978018
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   173.00000000000003
+  ],
+  "jain_delivery": 0.9974563944228663,
+  "urllc_pkt_loss": 0.01965238869574233,
+  "urllc_slot_miss": 0.023515625,
+  "urllc_res_MHz": 12.461252278792633
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 170.57191917166233,
+  "spectral_eff": 4.078377616782758,
+  "drop_ratio": [
+   0.009371327910530658,
+   0.21303918260021748,
+   0.005662299063299021
+  ],
+  "delivery_ratio": [
+   0.9906286720894698,
+   0.7868355820552903,
+   0.9942002538558689
+  ],
+  "mean_delay_ms": [
+   0.0,
+   38.02589007666305,
+   98.34338735753364
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   196.0
+  ],
+  "jain_delivery": 0.9891144465070657,
+  "urllc_pkt_loss": 0.009790758626301443,
+  "urllc_slot_miss": 0.009234375,
+  "urllc_res_MHz": 16.321791449989362
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 173.62576810176054,
+  "spectral_eff": 4.151395198938318,
+  "drop_ratio": [
+   0.010395804563670891,
+   0.1960108702537278,
+   0.0040784140579903485
+  ],
+  "delivery_ratio": [
+   0.9896041954363287,
+   0.8038890067701299,
+   0.9958083428691681
+  ],
+  "mean_delay_ms": [
+   0.0,
+   36.715423798493184,
+   93.04592350981592
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9909111551056007,
+  "urllc_pkt_loss": 0.010801332908104675,
+  "urllc_slot_miss": 0.0098125,
+  "urllc_res_MHz": 15.6971183323681
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 113.94094042465812,
+  "spectral_eff": 2.7243299091654034,
+  "drop_ratio": [
+   0.00032856821434541994,
+   0.5240429520728764,
+   0.1540181987225146
+  ],
+  "delivery_ratio": [
+   0.9996714317856544,
+   0.4751181734004171,
+   0.8437747583031863
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.69434729481689,
+   169.65397191031468
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9250801137440591,
+  "urllc_pkt_loss": 0.0003897929372669609,
+  "urllc_slot_miss": 0.001140625,
+  "urllc_res_MHz": 26.1733950506497
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 111.68691163985996,
+  "spectral_eff": 2.670436040888918,
+  "drop_ratio": [
+   0.0002672493476748513,
+   0.5362350832757704,
+   0.166670891681537
+  ],
+  "delivery_ratio": [
+   0.999732750652325,
+   0.46292604219751954,
+   0.8311631126123646
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.729121520311445,
+   171.3323290824853
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9208624506657819,
+  "urllc_pkt_loss": 0.00030973445520202954,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.560056540030455
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 202.35438736011525,
+  "spectral_eff": 4.838296995631083,
+  "drop_ratio": [
+   0.10689930143578269,
+   0.02363504719116341,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8931006985642143,
+   0.9763649528088444,
+   0.9999999999999954
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.255455541848686,
+   33.78588010078707
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   134.0
+  ],
+  "jain_delivery": 0.9977075511508074,
+  "urllc_pkt_loss": 0.1270331245250629,
+  "urllc_slot_miss": 0.358859375,
+  "urllc_res_MHz": 8.315481385047313
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 189.18737331303453,
+  "spectral_eff": 4.523473455916819,
+  "drop_ratio": [
+   0.017904914500915272,
+   0.1087709355012644,
+   0.00026388278786020097
+  ],
+  "delivery_ratio": [
+   0.9820950854990848,
+   0.8912115975948176,
+   0.9997112211679499
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.355958592460443,
+   64.01180880667776
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   173.00000000000003
+  ],
+  "jain_delivery": 0.9975415889114242,
+  "urllc_pkt_loss": 0.01900404623442961,
+  "urllc_slot_miss": 0.02028125,
+  "urllc_res_MHz": 12.347620070483508
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 173.6300134212388,
+  "spectral_eff": 4.151496704602441,
+  "drop_ratio": [
+   0.010346465094419784,
+   0.19599208986473407,
+   0.00412104542444489
+  ],
+  "delivery_ratio": [
+   0.9896535349055798,
+   0.803907037883982,
+   0.9957651219610726
+  ],
+  "mean_delay_ms": [
+   0.0,
+   36.43621815814971,
+   92.05112011531705
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9909129538775727,
+  "urllc_pkt_loss": 0.01092995145306145,
+  "urllc_slot_miss": 0.009265625,
+  "urllc_res_MHz": 15.69658453131719
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 176.01975597359473,
+  "spectral_eff": 4.208635491471534,
+  "drop_ratio": [
+   0.011183167022557944,
+   0.18265867548457526,
+   0.003045899521902957
+  ],
+  "delivery_ratio": [
+   0.9888168329774423,
+   0.8172609601170541,
+   0.9968607223239452
+  ],
+  "mean_delay_ms": [
+   0.0,
+   35.50446864131227,
+   88.3376207627446
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   194.0
+  ],
+  "jain_delivery": 0.9922012493448191,
+  "urllc_pkt_loss": 0.011605855031150624,
+  "urllc_slot_miss": 0.009828125,
+  "urllc_res_MHz": 15.194925331184292
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 112.38689690172566,
+  "spectral_eff": 2.687172700931993,
+  "drop_ratio": [
+   0.000299343288362479,
+   0.5324083328237244,
+   0.1641699999359895
+  ],
+  "delivery_ratio": [
+   0.9997006567116378,
+   0.46675279264958097,
+   0.8336085918980031
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.71105454055696,
+   170.31207844626647
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9222166710992611,
+  "urllc_pkt_loss": 0.00036091938635829715,
+  "urllc_slot_miss": 0.00109375,
+  "urllc_res_MHz": 26.441194963647288
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 111.49123657265724,
+  "spectral_eff": 2.665757446556876,
+  "drop_ratio": [
+   0.00027791853792856355,
+   0.537250822769743,
+   0.1693121292306125
+  ],
+  "delivery_ratio": [
+   0.9997220814620718,
+   0.46191030270355177,
+   0.8285298535827309
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.72164346391259,
+   170.92028773075253
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.920502986539834,
+  "urllc_pkt_loss": 0.00032023392825972544,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.594884836923306
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 202.18215905077454,
+  "spectral_eff": 4.834179013695941,
+  "drop_ratio": [
+   0.09744572566417567,
+   0.02587126461547862,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9025542743358497,
+   0.9741287353845364,
+   1.0000000000000047
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.754886356546763,
+   34.88675437524765
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   135.0
+  ],
+  "jain_delivery": 0.9981559949698003,
+  "urllc_pkt_loss": 0.10559845027777669,
+  "urllc_slot_miss": 0.2883125,
+  "urllc_res_MHz": 8.441011995004978
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 188.6181384516005,
+  "spectral_eff": 4.509863040270216,
+  "drop_ratio": [
+   0.01778591403903246,
+   0.11194357891703538,
+   0.0002663761624282871
+  ],
+  "delivery_ratio": [
+   0.9822140859609806,
+   0.8880348933038109,
+   0.9997040066587587
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.630438525002376,
+   65.02490283923866
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   174.00000000000003
+  ],
+  "jain_delivery": 0.9973789191365771,
+  "urllc_pkt_loss": 0.018220523057499053,
+  "urllc_slot_miss": 0.019671875,
+  "urllc_res_MHz": 12.484555594681947
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 171.34331414704886,
+  "spectral_eff": 4.0968216843443646,
+  "drop_ratio": [
+   0.009598238337493807,
+   0.2087412428469047,
+   0.005376931548489151
+  ],
+  "delivery_ratio": [
+   0.990401761662503,
+   0.7911418896811134,
+   0.9944937428639873
+  ],
+  "mean_delay_ms": [
+   0.0,
+   37.51275481049735,
+   96.48013766957509
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   196.0
+  ],
+  "jain_delivery": 0.9895892563075178,
+  "urllc_pkt_loss": 0.009660827647212456,
+  "urllc_slot_miss": 0.0089375,
+  "urllc_res_MHz": 16.157096491028412
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 174.82985195041556,
+  "spectral_eff": 4.180184865144407,
+  "drop_ratio": [
+   0.010736568331692049,
+   0.18930558074637352,
+   0.0036558896771979998
+  ],
+  "delivery_ratio": [
+   0.9892634316683083,
+   0.8106095137021329,
+   0.9962461792232927
+  ],
+  "mean_delay_ms": [
+   0.0,
+   36.06003242370486,
+   90.49331098405968
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9915752183355051,
+  "urllc_pkt_loss": 0.011133378743554308,
+  "urllc_slot_miss": 0.0098125,
+  "urllc_res_MHz": 15.441519731777335
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 112.5036080442479,
+  "spectral_eff": 2.6899632664225104,
+  "drop_ratio": [
+   0.00029136033969008227,
+   0.5317966906116909,
+   0.16281999246186316
+  ],
+  "delivery_ratio": [
+   0.9997086396603099,
+   0.46736443486159984,
+   0.8349505987780561
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.71566720376454,
+   170.46292347203823
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9224268714652731,
+  "urllc_pkt_loss": 0.0002913603773510617,
+  "urllc_slot_miss": 0.000890625,
+  "urllc_res_MHz": 26.42062521742008
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 111.60994809712447,
+  "spectral_eff": 2.668595841215226,
+  "drop_ratio": [
+   0.00027106213635807286,
+   0.5366288243168679,
+   0.16794934261149638
+  ],
+  "delivery_ratio": [
+   0.9997289378636416,
+   0.4625323011564297,
+   0.8299061829651883
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.726003943862814,
+   171.07002154127036
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9207236839024437,
+  "urllc_pkt_loss": 0.0003149841917308775,
+  "urllc_slot_miss": 0.0009375,
+  "urllc_res_MHz": 26.573947638493475
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "Reactive",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 192.40441152982768,
+  "spectral_eff": 5.111547663128364,
+  "drop_ratio": [
+   0.6510372952616635,
+   0.005201085592835883,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.34896270473833535,
+   0.9947848408127629,
+   1.0000000000000047
+  ],
+  "mean_delay_ms": [
+   0.0,
+   14.245503293413286,
+   22.657003383869288
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   118.00000000000001
+  ],
+  "jain_delivery": 0.8672327678605387,
+  "urllc_pkt_loss": 0.6559480171088914,
+  "urllc_slot_miss": 0.60915625,
+  "urllc_res_MHz": 5.053824020409294
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "MaxWeight",
+  "forecaster": "none",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 192.39733854896693,
+  "spectral_eff": 5.11135975746392,
+  "drop_ratio": [
+   0.6304464753614992,
+   0.0013499331076845577,
+   0.2536151124027287
+  ],
+  "delivery_ratio": [
+   0.3695535246385007,
+   0.9986359932978621,
+   0.7463848875972712
+  ],
+  "mean_delay_ms": [
+   0.0,
+   8.12251752301002,
+   22.334577153086958
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   190.0
+  ],
+  "jain_delivery": 0.8814506796817462,
+  "urllc_pkt_loss": 0.6357430936434878,
+  "urllc_slot_miss": 0.583953125,
+  "urllc_res_MHz": 5.311591714125778
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "FP-norm",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 190.1663269246437,
+  "spectral_eff": 5.05208917128532,
+  "drop_ratio": [
+   0.10502330162882578,
+   0.07876803673723042,
+   0.48324734619906806
+  ],
+  "delivery_ratio": [
+   0.8949766983711822,
+   0.9212205630558014,
+   0.5144246086166097
+  ],
+  "mean_delay_ms": [
+   0.0,
+   28.292456416971238,
+   186.76149541470588
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.945846602726637,
+  "urllc_pkt_loss": 0.11498891649375347,
+  "urllc_slot_miss": 0.22415625,
+  "urllc_res_MHz": 7.379773517383
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 190.02557559861842,
+  "spectral_eff": 5.048349874946394,
+  "drop_ratio": [
+   0.1304244723721309,
+   0.08890503217607933,
+   0.00011616357396878094
+  ],
+  "delivery_ratio": [
+   0.869575527627871,
+   0.9110949678239197,
+   0.9998838364260274
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.501554053484174,
+   57.42365887021915
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   166.0
+  ],
+  "jain_delivery": 0.9965729127825017,
+  "urllc_pkt_loss": 0.14708055589460103,
+  "urllc_slot_miss": 0.382859375,
+  "urllc_res_MHz": 7.310099129064225
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 168.86342730974422,
+  "spectral_eff": 4.4861417178013,
+  "drop_ratio": [
+   0.019761868810112083,
+   0.2210781403313121,
+   0.0074208661886145085
+  ],
+  "delivery_ratio": [
+   0.9802381311898881,
+   0.7788018237357033,
+   0.9924448578871665
+  ],
+  "mean_delay_ms": [
+   0.0,
+   38.410442737977334,
+   100.26088325761162
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   197.0
+  ],
+  "jain_delivery": 0.988720319715915,
+  "urllc_pkt_loss": 0.020722022513495104,
+  "urllc_slot_miss": 0.022125,
+  "urllc_res_MHz": 12.399308718776103
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 145.5215274467978,
+  "spectral_eff": 3.866024784157481,
+  "drop_ratio": [
+   0.009516683032611523,
+   0.3505017566382684,
+   0.04223489628522177
+  ],
+  "delivery_ratio": [
+   0.9904833169673891,
+   0.6487541853350491,
+   0.9563784667811831
+  ],
+  "mean_delay_ms": [
+   0.0,
+   46.867301616432634,
+   137.1963570999719
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9694128271838096,
+  "urllc_pkt_loss": 0.009928564210183701,
+  "urllc_slot_miss": 0.00996875,
+  "urllc_res_MHz": 16.583977157146048
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 145.33994860085923,
+  "spectral_eff": 3.8612008359005205,
+  "drop_ratio": [
+   0.009542926704793793,
+   0.3514469361553914,
+   0.044608304616309276
+  ],
+  "delivery_ratio": [
+   0.9904570732952046,
+   0.647812017027698,
+   0.9540038035643895
+  ],
+  "mean_delay_ms": [
+   0.0,
+   46.61728589734484,
+   136.83511677918784
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9693484351629229,
+  "urllc_pkt_loss": 0.009970562102414485,
+  "urllc_slot_miss": 0.010046875,
+  "urllc_res_MHz": 16.607610506261516
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 90.29902112059177,
+  "spectral_eff": 2.3989457763559887,
+  "drop_ratio": [
+   0.00030618637394327024,
+   0.6510631557212565,
+   0.3156411203746537
+  ],
+  "delivery_ratio": [
+   0.9996938136260565,
+   0.3480979697520369,
+   0.6820308344410245
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.94450973682383,
+   186.47428049429294
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.8660974889761495,
+  "urllc_pkt_loss": 0.0003556696498294492,
+  "urllc_slot_miss": 0.00103125,
+  "urllc_res_MHz": 26.069525907126938
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "EWMA",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 89.43537398803683,
+  "spectral_eff": 2.3760015338249674,
+  "drop_ratio": [
+   0.00027923981812570745,
+   0.6556659007255758,
+   0.32310227087177146
+  ],
+  "delivery_ratio": [
+   0.9997207601818744,
+   0.3434952247477231,
+   0.6745696839439124
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.946851586975676,
+   186.8056700481085
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.8630681898199809,
+  "urllc_pkt_loss": 0.00032023392825972544,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.21995911611335
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 190.13154273547528,
+  "spectral_eff": 5.051165070639997,
+  "drop_ratio": [
+   0.1359180366022066,
+   0.08757416486299006,
+   5.635193007576452e-05
+  ],
+  "delivery_ratio": [
+   0.8640819633977925,
+   0.912425550230691,
+   0.9999436480699274
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.40077858851288,
+   57.029836438710994
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   165.0
+  ],
+  "jain_delivery": 0.9963222932480794,
+  "urllc_pkt_loss": 0.15186175343824931,
+  "urllc_slot_miss": 0.3646875,
+  "urllc_res_MHz": 7.256266583383829
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 169.5185120760047,
+  "spectral_eff": 4.503545149352091,
+  "drop_ratio": [
+   0.022620043011849923,
+   0.2170821118624533,
+   0.006188565018661519
+  ],
+  "delivery_ratio": [
+   0.9773799569881486,
+   0.7827939001421018,
+   0.9936739013187496
+  ],
+  "mean_delay_ms": [
+   0.0,
+   38.22179194070871,
+   99.40484042218499
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   197.0
+  ],
+  "jain_delivery": 0.9892255914834179,
+  "urllc_pkt_loss": 0.02392436179609236,
+  "urllc_slot_miss": 0.030171875,
+  "urllc_res_MHz": 12.26847450748796
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 141.42200321474314,
+  "spectral_eff": 3.7571140094944555,
+  "drop_ratio": [
+   0.008213503625714349,
+   0.37320823300049266,
+   0.049753605596603516
+  ],
+  "delivery_ratio": [
+   0.9917864963742851,
+   0.6260154304550842,
+   0.9487430528610565
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.81728998932525,
+   143.03370285710716
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9648753223455815,
+  "urllc_pkt_loss": 0.008634504155822679,
+  "urllc_slot_miss": 0.0099375,
+  "urllc_res_MHz": 17.28418732791785
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 141.77995318099852,
+  "spectral_eff": 3.766623553994925,
+  "drop_ratio": [
+   0.008391324415722991,
+   0.37117549597687194,
+   0.05066894722810952
+  ],
+  "delivery_ratio": [
+   0.9916086755842775,
+   0.628051180529625,
+   0.9478281413586989
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.53269608421897,
+   142.22201115268126
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9653871953812336,
+  "urllc_pkt_loss": 0.008814307631935723,
+  "urllc_slot_miss": 0.01003125,
+  "urllc_res_MHz": 17.216703073123465
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 91.31737778655975,
+  "spectral_eff": 2.4260001385443153,
+  "drop_ratio": [
+   0.00032961937104861996,
+   0.6456394627702656,
+   0.30675089936527916
+  ],
+  "delivery_ratio": [
+   0.9996703806289514,
+   0.3535216627030278,
+   0.6909210554504
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.94113127947523,
+   185.97974126007873
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.869580978347364,
+  "urllc_pkt_loss": 0.000384543200738113,
+  "urllc_slot_miss": 0.001140625,
+  "urllc_res_MHz": 25.892098925321616
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "AR(10)",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 89.83639529663722,
+  "spectral_eff": 2.386655341170353,
+  "drop_ratio": [
+   0.00028320161355648883,
+   0.653542124034917,
+   0.31917145201455843
+  ],
+  "delivery_ratio": [
+   0.9997167983864435,
+   0.34561900143837376,
+   0.6785005028011221
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.944830652620034,
+   186.68173579722554
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.8645276144052059,
+  "urllc_pkt_loss": 0.00032679609892078543,
+  "urllc_slot_miss": 0.00096875,
+  "urllc_res_MHz": 26.149740330621185
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 190.7645379832326,
+  "spectral_eff": 5.067981656879984,
+  "drop_ratio": [
+   0.11538945675112705,
+   0.08683606440324734,
+   8.212829872389765e-05
+  ],
+  "delivery_ratio": [
+   0.8846105432488752,
+   0.9131619269872582,
+   0.999911493430797
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.481006002423754,
+   57.12482198570394
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   165.0
+  ],
+  "jain_delivery": 0.9972434850210177,
+  "urllc_pkt_loss": 0.1303286466310472,
+  "urllc_slot_miss": 0.357515625,
+  "urllc_res_MHz": 7.262608344046052
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 172.31242384603397,
+  "spectral_eff": 4.577770127176293,
+  "drop_ratio": [
+   0.01986216724113539,
+   0.20200074462732043,
+   0.004368145158286561
+  ],
+  "delivery_ratio": [
+   0.9801378327588648,
+   0.7978859999422687,
+   0.9955058757609696
+  ],
+  "mean_delay_ms": [
+   0.0,
+   37.137122843499654,
+   94.66258935389202
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9906624882432272,
+  "urllc_pkt_loss": 0.020900513555475935,
+  "urllc_slot_miss": 0.023734375,
+  "urllc_res_MHz": 11.749618299666125
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 148.43025384098826,
+  "spectral_eff": 3.94330000609593,
+  "drop_ratio": [
+   0.009765768346672836,
+   0.33453248763042476,
+   0.03408734951829538
+  ],
+  "delivery_ratio": [
+   0.9902342316533274,
+   0.6647240327593053,
+   0.9645481845132896
+  ],
+  "mean_delay_ms": [
+   0.0,
+   46.5090565298288,
+   134.52619853092025
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9721589501139996,
+  "urllc_pkt_loss": 0.010196300773154946,
+  "urllc_slot_miss": 0.0093125,
+  "urllc_res_MHz": 16.088642494170276
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 152.56739497520041,
+  "spectral_eff": 4.053210137201921,
+  "drop_ratio": [
+   0.010978127654326734,
+   0.31162009324091844,
+   0.0280529174643142
+  ],
+  "delivery_ratio": [
+   0.9890218723456734,
+   0.6876973253168388,
+   0.9707420495479396
+  ],
+  "mean_delay_ms": [
+   0.0,
+   45.056948002450255,
+   128.08285699055682
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9761507115672432,
+  "urllc_pkt_loss": 0.011382741228674586,
+  "urllc_slot_miss": 0.0099375,
+  "urllc_res_MHz": 15.371131485067172
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 91.23678536895615,
+  "spectral_eff": 2.4238590650596064,
+  "drop_ratio": [
+   0.00032856821434541994,
+   0.6460505903168156,
+   0.3081377864155554
+  ],
+  "delivery_ratio": [
+   0.9996714317856544,
+   0.3531105351564785,
+   0.6895341684001219
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.943291858118286,
+   186.0082919192268
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.8692483229852751,
+  "urllc_pkt_loss": 0.0003897929372669609,
+  "urllc_slot_miss": 0.001140625,
+  "urllc_res_MHz": 25.906726448818212
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "LSTM",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 89.41260168995929,
+  "spectral_eff": 2.3753965493233298,
+  "drop_ratio": [
+   0.0002672493476748513,
+   0.6557903134188424,
+   0.32324119428599896
+  ],
+  "delivery_ratio": [
+   0.999732750652325,
+   0.3433708120544463,
+   0.6744307605296777
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.94937635856118,
+   187.0241212078682
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.862989779211776,
+  "urllc_pkt_loss": 0.00030973445520202954,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.223921647024632
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 190.97363856321357,
+  "spectral_eff": 5.073536766414439,
+  "drop_ratio": [
+   0.1230063256614924,
+   0.0846452553685025,
+   0.00010305590849164046
+  ],
+  "delivery_ratio": [
+   0.8769936743385051,
+   0.9153546022155988,
+   0.9998969440915015
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.159455069480522,
+   56.19221839802056
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   164.0
+  ],
+  "jain_delivery": 0.9969663558336392,
+  "urllc_pkt_loss": 0.14781420657450753,
+  "urllc_slot_miss": 0.43146875,
+  "urllc_res_MHz": 7.128477371118523
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 172.91618959195165,
+  "spectral_eff": 4.593810182407271,
+  "drop_ratio": [
+   0.019199560064957377,
+   0.19874611213916216,
+   0.004419963913718421
+  ],
+  "delivery_ratio": [
+   0.9808004399350423,
+   0.801149938547145,
+   0.9954631769041177
+  ],
+  "mean_delay_ms": [
+   0.0,
+   36.662595861293944,
+   92.97871407154206
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.990975787566982,
+  "urllc_pkt_loss": 0.02032960470796372,
+  "urllc_slot_miss": 0.02053125,
+  "urllc_res_MHz": 11.6134177516183
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 152.59056540461435,
+  "spectral_eff": 4.053825698733919,
+  "drop_ratio": [
+   0.010974501131201101,
+   0.31150672046674394,
+   0.02793714068458363
+  ],
+  "delivery_ratio": [
+   0.9890254988687989,
+   0.6878214621157502,
+   0.9708951102882927
+  ],
+  "mean_delay_ms": [
+   0.0,
+   45.19028831587143,
+   127.9975047050669
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.976164033005906,
+  "urllc_pkt_loss": 0.011595355558092928,
+  "urllc_slot_miss": 0.009390625,
+  "urllc_res_MHz": 15.372923280888951
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 155.84548805290333,
+  "spectral_eff": 4.140298207987927,
+  "drop_ratio": [
+   0.011925039016801092,
+   0.2935525796894655,
+   0.023824942897126316
+  ],
+  "delivery_ratio": [
+   0.9880749609831984,
+   0.7059074191456537,
+   0.9753118486672604
+  ],
+  "mean_delay_ms": [
+   0.0,
+   43.71905106396693,
+   122.35259022130808
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9790641929130708,
+  "urllc_pkt_loss": 0.012350005184114823,
+  "urllc_slot_miss": 0.0099375,
+  "urllc_res_MHz": 14.796511826945572
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 90.5676670385821,
+  "spectral_eff": 2.406082808211932,
+  "drop_ratio": [
+   0.000299343288362479,
+   0.6496348900980583,
+   0.31326700819733516
+  ],
+  "delivery_ratio": [
+   0.9997006567116378,
+   0.34952623537523764,
+   0.6844049466183443
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.94560646333665,
+   186.31975303239497
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.8670251900318785,
+  "urllc_pkt_loss": 0.00036091938635829715,
+  "urllc_slot_miss": 0.00109375,
+  "urllc_res_MHz": 26.022748109157174
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "Transformer",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 89.84987463684958,
+  "spectral_eff": 2.3870134425746565,
+  "drop_ratio": [
+   0.00027791853792856355,
+   0.6534648707025718,
+   0.3192900168736061
+  ],
+  "delivery_ratio": [
+   0.9997220814620718,
+   0.34569625477072957,
+   0.6783819379420749
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.94801714540324,
+   186.61656238501826
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.8645498861438433,
+  "urllc_pkt_loss": 0.00032023392825972544,
+  "urllc_slot_miss": 0.000953125,
+  "urllc_res_MHz": 26.1476182889283
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": "",
+  "throughput_Mbps": 190.63629057990914,
+  "spectral_eff": 5.06457454833425,
+  "drop_ratio": [
+   0.1101206790509714,
+   0.0882619450555089,
+   0.00011057560636230048
+  ],
+  "delivery_ratio": [
+   0.8898793209490571,
+   0.9117371925485152,
+   0.999884712653829
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.48223120472233,
+   57.29205495262148
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   165.0
+  ],
+  "jain_delivery": 0.9974139580979323,
+  "urllc_pkt_loss": 0.11962705871699064,
+  "urllc_slot_miss": 0.339671875,
+  "urllc_res_MHz": 7.291148921410957
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 172.13858824222643,
+  "spectral_eff": 4.5731518912047475,
+  "drop_ratio": [
+   0.019001810207457934,
+   0.20307599575551094,
+   0.004715882069222499
+  ],
+  "delivery_ratio": [
+   0.9809981897925564,
+   0.7968133511701178,
+   0.9951607878458277
+  ],
+  "mean_delay_ms": [
+   0.0,
+   37.05941377845325,
+   94.59625493773434
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   196.0
+  ],
+  "jain_delivery": 0.9905361540564722,
+  "urllc_pkt_loss": 0.01941352568367975,
+  "urllc_slot_miss": 0.019859375,
+  "urllc_res_MHz": 11.772915824452047
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 149.5247429397555,
+  "spectral_eff": 3.972376954751319,
+  "drop_ratio": [
+   0.010071772969053478,
+   0.3284627505034554,
+   0.03284132388170386
+  ],
+  "delivery_ratio": [
+   0.9899282270309429,
+   0.67080879147193,
+   0.9658403833430299
+  ],
+  "mean_delay_ms": [
+   0.0,
+   46.17005212586718,
+   132.7337514124538
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9732715588304804,
+  "urllc_pkt_loss": 0.010104430383900107,
+  "urllc_slot_miss": 0.009046875,
+  "urllc_res_MHz": 15.90070274384656
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.01,
+  "kappa": "",
+  "throughput_Mbps": 154.2144247059249,
+  "spectral_eff": 4.0969662595498875,
+  "drop_ratio": [
+   0.01140817793525067,
+   0.3025769346934553,
+   0.025938784368234595
+  ],
+  "delivery_ratio": [
+   0.9885918220647502,
+   0.6968390746098333,
+   0.9730933812828546
+  ],
+  "mean_delay_ms": [
+   0.0,
+   44.38794546974313,
+   125.19776962889317
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9776363611074518,
+  "urllc_pkt_loss": 0.011815844492304543,
+  "urllc_slot_miss": 0.00990625,
+  "urllc_res_MHz": 15.082771634430447
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-SC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 90.32872395119577,
+  "spectral_eff": 2.3997348821418436,
+  "drop_ratio": [
+   0.00029136033969008227,
+   0.6509078176458656,
+   0.3153530579158582
+  ],
+  "delivery_ratio": [
+   0.9997086396603099,
+   0.3482533078274261,
+   0.6823188968998184
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.94677130564423,
+   186.4821378848542
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.8661986060730668,
+  "urllc_pkt_loss": 0.0002913603773510617,
+  "urllc_slot_miss": 0.000890625,
+  "urllc_res_MHz": 26.064389024401557
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 1.0,
+  "method": "QPA-OC",
+  "forecaster": "Bayes",
+  "alpha": 0.001,
+  "kappa": "",
+  "throughput_Mbps": 89.61338659306199,
+  "spectral_eff": 2.380730738877954,
+  "drop_ratio": [
+   0.00027106213635807286,
+   0.65472447430282,
+   0.3213585721208935
+  ],
+  "delivery_ratio": [
+   0.9997289378636416,
+   0.34443665117047073,
+   0.6763133826947865
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.94912901493719,
+   186.77241282558933
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.863715206112743,
+  "urllc_pkt_loss": 0.0003149841917308775,
+  "urllc_slot_miss": 0.0009375,
+  "urllc_res_MHz": 26.18883051424058
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 0.0,
+  "throughput_Mbps": 201.63273172334874,
+  "spectral_eff": 4.821042196539261,
+  "drop_ratio": [
+   0.11386929599007786,
+   0.02669853143073788,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8861307040099249,
+   0.9733014685692586,
+   1.000000000000004
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.799459671097612,
+   35.04305814846799
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   135.0
+  ],
+  "jain_delivery": 0.9974043998042827,
+  "urllc_pkt_loss": 0.12781271039959682,
+  "urllc_slot_miss": 0.32065625,
+  "urllc_res_MHz": 8.463879925905896
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 0.5,
+  "throughput_Mbps": 199.39010435464408,
+  "spectral_eff": 4.767420936324062,
+  "drop_ratio": [
+   0.0593117430626677,
+   0.046537501534748386,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9406882569373313,
+   0.9534624984652605,
+   1.000000000000005
+  ],
+  "mean_delay_ms": [
+   0.0,
+   22.808031128847624,
+   42.94202591230668
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   148.0
+  ],
+  "jain_delivery": 0.9993024535584948,
+  "urllc_pkt_loss": 0.0657778862723327,
+  "urllc_slot_miss": 0.14615625,
+  "urllc_res_MHz": 9.535032783264143
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 1.0,
+  "throughput_Mbps": 195.68530611153628,
+  "spectral_eff": 4.678839144533463,
+  "drop_ratio": [
+   0.035863892297616495,
+   0.07028361252165377,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9641361077023864,
+   0.9297163874783562,
+   1.0000000000000002
+  ],
+  "mean_delay_ms": [
+   0.0,
+   25.700426007517944,
+   51.478647585663126
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   159.0
+  ],
+  "jain_delivery": 0.9991158547923411,
+  "urllc_pkt_loss": 0.038594750525957976,
+  "urllc_slot_miss": 0.06196875,
+  "urllc_res_MHz": 10.666683246575673
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 1.5,
+  "throughput_Mbps": 191.15647120088843,
+  "spectral_eff": 4.5705546213869415,
+  "drop_ratio": [
+   0.024874738344837583,
+   0.09691203344335686,
+   0.0001703274294284716
+  ],
+  "delivery_ratio": [
+   0.9751252616551628,
+   0.9030861194531606,
+   0.9998207371037454
+  ],
+  "mean_delay_ms": [
+   0.0,
+   28.2269100949429,
+   59.99372597135595
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   169.0
+  ],
+  "jain_delivery": 0.9981734540811282,
+  "urllc_pkt_loss": 0.02638517579398984,
+  "urllc_slot_miss": 0.034453125,
+  "urllc_res_MHz": 11.840159449914369
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 186.0112050894587,
+  "spectral_eff": 4.447531217281795,
+  "drop_ratio": [
+   0.01848676436249438,
+   0.126316331340241,
+   0.000363769019696004
+  ],
+  "delivery_ratio": [
+   0.9815132356375065,
+   0.8736570893723069,
+   0.9995978181261792
+  ],
+  "mean_delay_ms": [
+   0.0,
+   30.87496498224378,
+   69.62286347874738
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   180.0
+  ],
+  "jain_delivery": 0.9965978609625018,
+  "urllc_pkt_loss": 0.019435837063927354,
+  "urllc_slot_miss": 0.021828125,
+  "urllc_res_MHz": 13.057343536067448
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 2.5,
+  "throughput_Mbps": 180.263953109021,
+  "spectral_eff": 4.31011432035729,
+  "drop_ratio": [
+   0.01425137211103075,
+   0.15874947310874318,
+   0.0012647200201105083
+  ],
+  "delivery_ratio": [
+   0.9857486278889687,
+   0.8411955194138416,
+   0.9986659204229115
+  ],
+  "mean_delay_ms": [
+   0.0,
+   33.50013942059445,
+   79.88551111290688
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   189.0
+  ],
+  "jain_delivery": 0.9942889445554203,
+  "urllc_pkt_loss": 0.01490793930779599,
+  "urllc_slot_miss": 0.0151875,
+  "urllc_res_MHz": 14.320001200190749
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 3.0,
+  "throughput_Mbps": 173.9490923680321,
+  "spectral_eff": 4.159125887887169,
+  "drop_ratio": [
+   0.011240055665930079,
+   0.19411252083030914,
+   0.004001402919484673
+  ],
+  "delivery_ratio": [
+   0.9887599443340704,
+   0.8057964120806707,
+   0.9958924056918771
+  ],
+  "mean_delay_ms": [
+   0.0,
+   36.282005056490625,
+   91.40483446891135
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9911328102512775,
+  "urllc_pkt_loss": 0.01175547252222279,
+  "urllc_slot_miss": 0.01175,
+  "urllc_res_MHz": 15.627884071815627
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 3.5,
+  "throughput_Mbps": 166.99101917885554,
+  "spectral_eff": 3.992758234357312,
+  "drop_ratio": [
+   0.008794383808175285,
+   0.23289682004592516,
+   0.009339692147518423
+  ],
+  "delivery_ratio": [
+   0.9912056161918243,
+   0.76697090586886,
+   0.9905145125044422
+  ],
+  "mean_delay_ms": [
+   0.0,
+   39.359172009643835,
+   104.06380890883936
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   198.0
+  ],
+  "jain_delivery": 0.9869044875087832,
+  "urllc_pkt_loss": 0.00920278813507047,
+  "urllc_slot_miss": 0.009625,
+  "urllc_res_MHz": 16.98837935608415
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 4.0,
+  "throughput_Mbps": 159.2067096122929,
+  "spectral_eff": 3.806635254370046,
+  "drop_ratio": [
+   0.006707542885240591,
+   0.2758953963310821,
+   0.018199299445084475
+  ],
+  "delivery_ratio": [
+   0.9932924571147593,
+   0.7237085685609205,
+   0.981247019066014
+  ],
+  "mean_delay_ms": [
+   0.0,
+   42.60444652751648,
+   117.35248151653246
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9812463006742694,
+  "urllc_pkt_loss": 0.007074019972622624,
+  "urllc_slot_miss": 0.00846875,
+  "urllc_res_MHz": 18.418629694913747
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 4.5,
+  "throughput_Mbps": 150.62678880766805,
+  "spectral_eff": 3.6014891955505113,
+  "drop_ratio": [
+   0.00474327722495845,
+   0.3231262809116279,
+   0.032112519711754405
+  ],
+  "delivery_ratio": [
+   0.9952567227750418,
+   0.6761852408290894,
+   0.9666553606222731
+  ],
+  "mean_delay_ms": [
+   0.0,
+   45.75195409082434,
+   130.8641339185527
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9738338908484849,
+  "urllc_pkt_loss": 0.005050246540751736,
+  "urllc_slot_miss": 0.0073125,
+  "urllc_res_MHz": 19.916785461946485
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 5.0,
+  "throughput_Mbps": 141.66373292822504,
+  "spectral_eff": 3.387182370287526,
+  "drop_ratio": [
+   0.0030509590772861872,
+   0.3725277683818349,
+   0.05155233128959055
+  ],
+  "delivery_ratio": [
+   0.9969490409227139,
+   0.626705355579914,
+   0.94697276274047
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.61806395293777,
+   142.10461109040776
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9646511578048635,
+  "urllc_pkt_loss": 0.003303396710777578,
+  "urllc_slot_miss": 0.005859375,
+  "urllc_res_MHz": 21.448034914546458
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 5.5,
+  "throughput_Mbps": 132.61779526839905,
+  "spectral_eff": 3.1708938401835884,
+  "drop_ratio": [
+   0.0017537422282136734,
+   0.4222057882522126,
+   0.07703089033689077
+  ],
+  "delivery_ratio": [
+   0.998246257771786,
+   0.5769766908813132,
+   0.9212918807751989
+  ],
+  "mean_delay_ms": [
+   0.0,
+   48.721525611313034,
+   152.04387450187141
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9537926969564011,
+  "urllc_pkt_loss": 0.0019371527791448967,
+  "urllc_slot_miss": 0.004140625,
+  "urllc_res_MHz": 22.986694730395296
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "EWMA",
+  "alpha": null,
+  "kappa": 6.0,
+  "throughput_Mbps": 123.63083932720042,
+  "spectral_eff": 2.9560155640195567,
+  "drop_ratio": [
+   0.0009007097053631425,
+   0.4713273719898459,
+   0.11000896577947555
+  ],
+  "delivery_ratio": [
+   0.9990992902946368,
+   0.5278337534834444,
+   0.8880884025536031
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.28683328905657,
+   160.6372630749649
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9412254545508969,
+  "urllc_pkt_loss": 0.001018448886596504,
+  "urllc_slot_miss": 0.002609375,
+  "urllc_res_MHz": 24.518453200075935
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 0.0,
+  "throughput_Mbps": 201.70057771998603,
+  "spectral_eff": 4.822664395523815,
+  "drop_ratio": [
+   0.12061909561047973,
+   0.025407971408707042,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8793809043895208,
+   0.9745920285912983,
+   0.9999999999999982
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.721414064795162,
+   34.7484467878815
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   135.0
+  ],
+  "jain_delivery": 0.997030427390166,
+  "urllc_pkt_loss": 0.13416751646776728,
+  "urllc_slot_miss": 0.3090625,
+  "urllc_res_MHz": 8.404934150369918
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 0.5,
+  "throughput_Mbps": 199.458686709446,
+  "spectral_eff": 4.769060741645411,
+  "drop_ratio": [
+   0.06851706228581021,
+   0.044910408297324386,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9314829377141883,
+   0.9550895917026807,
+   0.9999999999999947
+  ],
+  "mean_delay_ms": [
+   0.0,
+   22.693357794536723,
+   42.50108796332786
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   147.0
+  ],
+  "jain_delivery": 0.9991283954799869,
+  "urllc_pkt_loss": 0.07501479769484069,
+  "urllc_slot_miss": 0.1475625,
+  "urllc_res_MHz": 9.461434234176815
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 1.0,
+  "throughput_Mbps": 195.87441131876605,
+  "spectral_eff": 4.68336065339687,
+  "drop_ratio": [
+   0.043731742164431577,
+   0.06816836899832933,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9562682578355705,
+   0.9318316310016765,
+   1.0000000000000078
+  ],
+  "mean_delay_ms": [
+   0.0,
+   25.54523992054078,
+   50.899212862027376
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   158.0
+  ],
+  "jain_delivery": 0.9991427524386419,
+  "urllc_pkt_loss": 0.04692083266071084,
+  "urllc_slot_miss": 0.073953125,
+  "urllc_res_MHz": 10.574690200859592
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 1.5,
+  "throughput_Mbps": 191.50731365700886,
+  "spectral_eff": 4.578943270743808,
+  "drop_ratio": [
+   0.02999786768671107,
+   0.09426934821224799,
+   9.97259719734628e-05
+  ],
+  "delivery_ratio": [
+   0.9700021323132888,
+   0.9057260597989054,
+   0.9998883803457385
+  ],
+  "mean_delay_ms": [
+   0.0,
+   28.000423377673627,
+   59.15738358295649
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   168.0
+  ],
+  "jain_delivery": 0.9983229457609832,
+  "urllc_pkt_loss": 0.03195514625109752,
+  "urllc_slot_miss": 0.045625,
+  "urllc_res_MHz": 11.730671940351362
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 186.57831277771407,
+  "spectral_eff": 4.461090772179917,
+  "drop_ratio": [
+   0.02128849384000959,
+   0.12278762163878723,
+   0.0002850100013782083
+  ],
+  "delivery_ratio": [
+   0.9787115061599891,
+   0.8771833612700426,
+   0.999674394502793
+  ],
+  "mean_delay_ms": [
+   0.0,
+   30.5809642238459,
+   68.5192378372699
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   178.0
+  ],
+  "jain_delivery": 0.9968519102362983,
+  "urllc_pkt_loss": 0.02258042924470728,
+  "urllc_slot_miss": 0.02978125,
+  "urllc_res_MHz": 12.924986595516337
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 2.5,
+  "throughput_Mbps": 180.97717857985384,
+  "spectral_eff": 4.3271675540319166,
+  "drop_ratio": [
+   0.015659144676950704,
+   0.15460828410607583,
+   0.0007919437514076409
+  ],
+  "delivery_ratio": [
+   0.9843408553230497,
+   0.8453340428287928,
+   0.9991363835279354
+  ],
+  "mean_delay_ms": [
+   0.0,
+   33.21186814876092,
+   78.75006354474212
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   187.0
+  ],
+  "jain_delivery": 0.9946308298623926,
+  "urllc_pkt_loss": 0.016505171646697982,
+  "urllc_slot_miss": 0.019609375,
+  "urllc_res_MHz": 14.169462704512183
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 3.0,
+  "throughput_Mbps": 174.81798594085316,
+  "spectral_eff": 4.179901148645028,
+  "drop_ratio": [
+   0.011869934906165001,
+   0.18922553287716343,
+   0.003035617326560019
+  ],
+  "delivery_ratio": [
+   0.9881300650938335,
+   0.8106810016935968,
+   0.996856331268166
+  ],
+  "mean_delay_ms": [
+   0.0,
+   35.94554520491262,
+   90.03275840060869
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   194.0
+  ],
+  "jain_delivery": 0.9915978527883924,
+  "urllc_pkt_loss": 0.012479936163203809,
+  "urllc_slot_miss": 0.014,
+  "urllc_res_MHz": 15.456600189975871
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 3.5,
+  "throughput_Mbps": 168.06627720402224,
+  "spectral_eff": 4.0184676728358255,
+  "drop_ratio": [
+   0.009043598663774485,
+   0.22693631913281515,
+   0.007598897927337319
+  ],
+  "delivery_ratio": [
+   0.9909564013362256,
+   0.7729294157649935,
+   0.9922539308738458
+  ],
+  "mean_delay_ms": [
+   0.0,
+   39.02383747239621,
+   102.64824825593514
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   197.0
+  ],
+  "jain_delivery": 0.9875661268978216,
+  "urllc_pkt_loss": 0.009520397195065772,
+  "urllc_slot_miss": 0.010796875,
+  "urllc_res_MHz": 16.792189432669428
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 4.0,
+  "throughput_Mbps": 160.4736405314165,
+  "spectral_eff": 3.8369275951472144,
+  "drop_ratio": [
+   0.006772313755489298,
+   0.26901831094830764,
+   0.015283338822764954
+  ],
+  "delivery_ratio": [
+   0.9932276862445105,
+   0.7306708506248352,
+   0.984336751787209
+  ],
+  "mean_delay_ms": [
+   0.0,
+   42.290572003945144,
+   115.94582498641363
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   199.0
+  ],
+  "jain_delivery": 0.9821420303314714,
+  "urllc_pkt_loss": 0.007161953059480827,
+  "urllc_slot_miss": 0.00890625,
+  "urllc_res_MHz": 18.19726877841345
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 4.5,
+  "throughput_Mbps": 152.08716114418252,
+  "spectral_eff": 3.63640672405305,
+  "drop_ratio": [
+   0.004768197116084374,
+   0.31512395876614413,
+   0.027969839377195677
+  ],
+  "delivery_ratio": [
+   0.9952318028839148,
+   0.6841881700915944,
+   0.9708113780453789
+  ],
+  "mean_delay_ms": [
+   0.0,
+   45.556327793294976,
+   129.5539681647166
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9750809675562945,
+  "urllc_pkt_loss": 0.0050988066036435796,
+  "urllc_slot_miss": 0.007484375,
+  "urllc_res_MHz": 19.668040590171763
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 5.0,
+  "throughput_Mbps": 143.2694847110794,
+  "spectral_eff": 3.425575923934017,
+  "drop_ratio": [
+   0.0030728621763892825,
+   0.3637626809816631,
+   0.0457124430640983
+  ],
+  "delivery_ratio": [
+   0.9969271378236109,
+   0.6354705843236448,
+   0.9528202201105831
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.522650918582656,
+   140.96815275927426
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9662688219419732,
+  "urllc_pkt_loss": 0.0033388324323473015,
+  "urllc_slot_miss": 0.00590625,
+  "urllc_res_MHz": 21.174919462959043
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 5.5,
+  "throughput_Mbps": 134.34560980118056,
+  "spectral_eff": 3.2122059163486947,
+  "drop_ratio": [
+   0.001777819522066091,
+   0.4128142952213023,
+   0.06926900810795793
+  ],
+  "delivery_ratio": [
+   0.9982221804779342,
+   0.5863692000835076,
+   0.9290681900254018
+  ],
+  "mean_delay_ms": [
+   0.0,
+   48.681564284642214,
+   150.97726419205932
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9558497604455568,
+  "urllc_pkt_loss": 0.0019647138959213483,
+  "urllc_slot_miss": 0.004203125,
+  "urllc_res_MHz": 22.691813717065404
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "AR(10)",
+  "alpha": null,
+  "kappa": 6.0,
+  "throughput_Mbps": 125.4325071242153,
+  "spectral_eff": 2.9990934730441303,
+  "drop_ratio": [
+   0.0009200401929269521,
+   0.4615818242118666,
+   0.1001092382927869
+  ],
+  "delivery_ratio": [
+   0.9990799598070725,
+   0.5375793012614375,
+   0.8980067153797469
+  ],
+  "mean_delay_ms": [
+   0.0,
+   49.260065806495014,
+   159.6047222386815
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.943779149055217,
+  "urllc_pkt_loss": 0.0010407602668441077,
+  "urllc_slot_miss": 0.00271875,
+  "urllc_res_MHz": 24.209651337418677
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 0.0,
+  "throughput_Mbps": 202.299314463317,
+  "spectral_eff": 4.8369802016905314,
+  "drop_ratio": [
+   0.1028331607835715,
+   0.02449135072213447,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8971668392164326,
+   0.9755086492778668,
+   1.0000000000000047
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.61669713459499,
+   34.53141314136632
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   134.0
+  ],
+  "jain_delivery": 0.9979065524506604,
+  "urllc_pkt_loss": 0.11556113777539789,
+  "urllc_slot_miss": 0.305453125,
+  "urllc_res_MHz": 8.413023761469113
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 0.5,
+  "throughput_Mbps": 200.28358981021003,
+  "spectral_eff": 4.788784189435108,
+  "drop_ratio": [
+   0.05648060539749055,
+   0.0419595542804172,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9435193946025107,
+   0.9580404457195834,
+   0.9999999999999979
+  ],
+  "mean_delay_ms": [
+   0.0,
+   22.411932529765622,
+   41.691268408415674
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   145.0
+  ],
+  "jain_delivery": 0.9993872988356886,
+  "urllc_pkt_loss": 0.06224350115428582,
+  "urllc_slot_miss": 0.136390625,
+  "urllc_res_MHz": 9.364077982663073
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 1.0,
+  "throughput_Mbps": 197.07584879337844,
+  "spectral_eff": 4.712087044752601,
+  "drop_ratio": [
+   0.035616594114897614,
+   0.06259584467130146,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9643834058851011,
+   0.937404155328712,
+   0.999999999999997
+  ],
+  "mean_delay_ms": [
+   0.0,
+   25.05734563390688,
+   49.30388108182555
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   156.0
+  ],
+  "jain_delivery": 0.999298070145109,
+  "urllc_pkt_loss": 0.03847269415166226,
+  "urllc_slot_miss": 0.066265625,
+  "urllc_res_MHz": 10.361147084280114
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 1.5,
+  "throughput_Mbps": 193.1636793645347,
+  "spectral_eff": 4.618547004228105,
+  "drop_ratio": [
+   0.024856350478017708,
+   0.0857725336243359,
+   7.511513171964553e-05
+  ],
+  "delivery_ratio": [
+   0.9751436495219797,
+   0.914226421991828,
+   0.9999197541578421
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.38407611462101,
+   56.788943665678794
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   165.0
+  ],
+  "jain_delivery": 0.9986042367950724,
+  "urllc_pkt_loss": 0.02650985703654998,
+  "urllc_slot_miss": 0.03803125,
+  "urllc_res_MHz": 11.398215365805434
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 188.82658549480888,
+  "spectral_eff": 4.514847012775386,
+  "drop_ratio": [
+   0.018609065986149566,
+   0.11067412903650467,
+   0.00023693981559490406
+  ],
+  "delivery_ratio": [
+   0.981390934013851,
+   0.8893030454481237,
+   0.9997318380518241
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.660336733825012,
+   64.92463155978018
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   173.00000000000003
+  ],
+  "jain_delivery": 0.9974563944228663,
+  "urllc_pkt_loss": 0.01965238869574233,
+  "urllc_slot_miss": 0.023515625,
+  "urllc_res_MHz": 12.461252278792633
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 2.5,
+  "throughput_Mbps": 183.93048307277283,
+  "spectral_eff": 4.397781116908835,
+  "drop_ratio": [
+   0.014733475446010677,
+   0.13835584625628916,
+   0.0004517730784855679
+  ],
+  "delivery_ratio": [
+   0.9852665245539911,
+   0.8615981553593026,
+   0.99949111232978
+  ],
+  "mean_delay_ms": [
+   0.0,
+   32.03723599815171,
+   73.8139093277164
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   183.0
+  ],
+  "jain_delivery": 0.9957584066773955,
+  "urllc_pkt_loss": 0.015338417703161522,
+  "urllc_slot_miss": 0.015390625,
+  "urllc_res_MHz": 13.565857934750547
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 3.0,
+  "throughput_Mbps": 178.58885265770962,
+  "spectral_eff": 4.270062638816346,
+  "drop_ratio": [
+   0.012052245460531307,
+   0.16832099885010737,
+   0.0014942846242404313
+  ],
+  "delivery_ratio": [
+   0.9879477545394695,
+   0.8316030366638808,
+   0.9984168470209706
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.38795426637441,
+   83.38485508916125
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   191.0
+  ],
+  "jain_delivery": 0.9934470146705692,
+  "urllc_pkt_loss": 0.012588868196177404,
+  "urllc_slot_miss": 0.011421875,
+  "urllc_res_MHz": 14.704916092858795
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 3.5,
+  "throughput_Mbps": 172.8225665540213,
+  "spectral_eff": 4.132190635666867,
+  "drop_ratio": [
+   0.0100094608764289,
+   0.20050773187987314,
+   0.004214583890008852
+  ],
+  "delivery_ratio": [
+   0.9899905391235718,
+   0.7993806531538222,
+   0.9956610235005261
+  ],
+  "mean_delay_ms": [
+   0.0,
+   37.01788624780103,
+   94.1646499852079
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9904370516521499,
+  "urllc_pkt_loss": 0.010445663258275225,
+  "urllc_slot_miss": 0.00959375,
+  "urllc_res_MHz": 15.878604890837378
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 4.0,
+  "throughput_Mbps": 166.50582692812742,
+  "spectral_eff": 3.9811572790253,
+  "drop_ratio": [
+   0.008141991473475569,
+   0.2356737090581545,
+   0.00891798503195974
+  ],
+  "delivery_ratio": [
+   0.9918580085265237,
+   0.7641777102737862,
+   0.9909227470767519
+  ],
+  "mean_delay_ms": [
+   0.0,
+   39.829716701765605,
+   105.7078870065179
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   198.0
+  ],
+  "jain_delivery": 0.9865012348162145,
+  "urllc_pkt_loss": 0.008454700679709637,
+  "urllc_slot_miss": 0.008703125,
+  "urllc_res_MHz": 17.098247233895258
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 4.5,
+  "throughput_Mbps": 159.47675834893616,
+  "spectral_eff": 3.813092124459301,
+  "drop_ratio": [
+   0.0064176822184633005,
+   0.2744580567428037,
+   0.01644929074460628
+  ],
+  "delivery_ratio": [
+   0.9935823177815375,
+   0.7251235686347247,
+   0.9829655812354794
+  ],
+  "mean_delay_ms": [
+   0.0,
+   42.84484680295342,
+   117.92744215952179
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9813564099507198,
+  "urllc_pkt_loss": 0.006731474664115294,
+  "urllc_slot_miss": 0.008109375,
+  "urllc_res_MHz": 18.37813665921477
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 5.0,
+  "throughput_Mbps": 151.85013840049325,
+  "spectral_eff": 3.6307395060418735,
+  "drop_ratio": [
+   0.004715619104827376,
+   0.3164225571137959,
+   0.028168852836441126
+  ],
+  "delivery_ratio": [
+   0.9952843808951728,
+   0.682871215985255,
+   0.97057298077854
+  ],
+  "mean_delay_ms": [
+   0.0,
+   45.68399835639045,
+   130.07891135535715
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9748518436654077,
+  "urllc_pkt_loss": 0.0050988066036435796,
+  "urllc_slot_miss": 0.007265625,
+  "urllc_res_MHz": 19.709733976961264
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 5.5,
+  "throughput_Mbps": 143.8852005623226,
+  "spectral_eff": 3.4402977008724682,
+  "drop_ratio": [
+   0.003195286780894947,
+   0.3603675216487886,
+   0.044028362244060607
+  ],
+  "delivery_ratio": [
+   0.9968047132191056,
+   0.6388618356848352,
+   0.954498831221655
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.44024755588608,
+   140.36522758171338
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9669179611493977,
+  "urllc_pkt_loss": 0.0034477644653208967,
+  "urllc_slot_miss": 0.00603125,
+  "urllc_res_MHz": 21.07039588582789
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "LSTM",
+  "alpha": null,
+  "kappa": 6.0,
+  "throughput_Mbps": 135.82786705570405,
+  "spectral_eff": 3.2476467136295097,
+  "drop_ratio": [
+   0.001970743250727486,
+   0.40468038957282687,
+   0.06465812847702888
+  ],
+  "delivery_ratio": [
+   0.9980292567492722,
+   0.594504067369094,
+   0.9336923692216011
+  ],
+  "mean_delay_ms": [
+   0.0,
+   48.56714900569267,
+   149.62510744008353
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9576789577310056,
+  "urllc_pkt_loss": 0.002132705464844483,
+  "urllc_slot_miss": 0.004546875,
+  "urllc_res_MHz": 22.439903388854642
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 0.0,
+  "throughput_Mbps": 202.35438736011525,
+  "spectral_eff": 4.838296995631083,
+  "drop_ratio": [
+   0.10689930143578269,
+   0.02363504719116341,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.8931006985642143,
+   0.9763649528088444,
+   0.9999999999999954
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.255455541848686,
+   33.78588010078707
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   134.0
+  ],
+  "jain_delivery": 0.9977075511508074,
+  "urllc_pkt_loss": 0.1270331245250629,
+  "urllc_slot_miss": 0.358859375,
+  "urllc_res_MHz": 8.315481385047313
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 0.5,
+  "throughput_Mbps": 200.53758820908536,
+  "spectral_eff": 4.794857295663275,
+  "drop_ratio": [
+   0.05491753319617794,
+   0.04076079962289298,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9450824668038185,
+   0.9592392003771039,
+   0.999999999999998
+  ],
+  "mean_delay_ms": [
+   0.0,
+   22.110845226782452,
+   40.98411457339163
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   144.00000000000003
+  ],
+  "jain_delivery": 0.9994220600443374,
+  "urllc_pkt_loss": 0.06095600327058586,
+  "urllc_slot_miss": 0.150125,
+  "urllc_res_MHz": 9.26024687119793
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 1.0,
+  "throughput_Mbps": 197.42184486906697,
+  "spectral_eff": 4.720359817067267,
+  "drop_ratio": [
+   0.03299506137471309,
+   0.061029557053675916,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.967004938625284,
+   0.9389704429463351,
+   0.9999999999999967
+  ],
+  "mean_delay_ms": [
+   0.0,
+   24.739124717081815,
+   48.4901151731947
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   155.0
+  ],
+  "jain_delivery": 0.9993373940486681,
+  "urllc_pkt_loss": 0.03488187436593026,
+  "urllc_slot_miss": 0.059734375,
+  "urllc_res_MHz": 10.250859945108287
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 1.5,
+  "throughput_Mbps": 193.51835862250672,
+  "spectral_eff": 4.627027391585386,
+  "drop_ratio": [
+   0.02320501422826836,
+   0.0840271035667243,
+   9.888971072266529e-05
+  ],
+  "delivery_ratio": [
+   0.9767949857717306,
+   0.9159727671361464,
+   0.9999011102892758
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.102593211722333,
+   55.99776433584699
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   164.0
+  ],
+  "jain_delivery": 0.9986540807611429,
+  "urllc_pkt_loss": 0.02472363418260946,
+  "urllc_slot_miss": 0.03321875,
+  "urllc_res_MHz": 11.283944481103378
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 189.18737331303453,
+  "spectral_eff": 4.523473455916819,
+  "drop_ratio": [
+   0.017904914500915272,
+   0.1087709355012644,
+   0.00026388278786020097
+  ],
+  "delivery_ratio": [
+   0.9820950854990848,
+   0.8912115975948176,
+   0.9997112211679499
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.355958592460443,
+   64.01180880667776
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   173.00000000000003
+  ],
+  "jain_delivery": 0.9975415889114242,
+  "urllc_pkt_loss": 0.01900404623442961,
+  "urllc_slot_miss": 0.02028125,
+  "urllc_res_MHz": 12.347620070483508
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 2.5,
+  "throughput_Mbps": 184.3143794726206,
+  "spectral_eff": 4.406960086647264,
+  "drop_ratio": [
+   0.014526622368622774,
+   0.13625730752388818,
+   0.0004876910980734227
+  ],
+  "delivery_ratio": [
+   0.9854733776313773,
+   0.8637025804475559,
+   0.9994617352008226
+  ],
+  "mean_delay_ms": [
+   0.0,
+   31.718334214425415,
+   72.84618313071483
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   183.0
+  ],
+  "jain_delivery": 0.9958942605714433,
+  "urllc_pkt_loss": 0.015082493047380184,
+  "urllc_slot_miss": 0.013640625,
+  "urllc_res_MHz": 13.450506130307017
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 3.0,
+  "throughput_Mbps": 179.02134860409677,
+  "spectral_eff": 4.280403624575668,
+  "drop_ratio": [
+   0.012163685105263469,
+   0.16590982532670073,
+   0.0015842615852853885
+  ],
+  "delivery_ratio": [
+   0.9878363148947361,
+   0.8340217997057131,
+   0.9983347846346416
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.03440770102978,
+   82.17096203500755
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   190.0
+  ],
+  "jain_delivery": 0.9936573891692462,
+  "urllc_pkt_loss": 0.012448437744030722,
+  "urllc_slot_miss": 0.010609375,
+  "urllc_res_MHz": 14.590126364772305
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 3.5,
+  "throughput_Mbps": 173.29064651310964,
+  "spectral_eff": 4.143382435801854,
+  "drop_ratio": [
+   0.0102351449011525,
+   0.19788398221598572,
+   0.004326364429307314
+  ],
+  "delivery_ratio": [
+   0.9897648550988488,
+   0.8020130295676341,
+   0.9955577199724146
+  ],
+  "mean_delay_ms": [
+   0.0,
+   36.59139576178383,
+   92.68701987994847
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9907237943952703,
+  "urllc_pkt_loss": 0.010621529431991633,
+  "urllc_slot_miss": 0.0091875,
+  "urllc_res_MHz": 15.764699059462169
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 4.0,
+  "throughput_Mbps": 167.02545361209746,
+  "spectral_eff": 3.9935815622676882,
+  "drop_ratio": [
+   0.00845124979652007,
+   0.23275087949780712,
+   0.009078814562898649
+  ],
+  "delivery_ratio": [
+   0.9915487502034789,
+   0.7671089332735587,
+   0.9907697356092892
+  ],
+  "mean_delay_ms": [
+   0.0,
+   39.38198081377994,
+   104.10958877729085
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   198.0
+  ],
+  "jain_delivery": 0.9868927831522537,
+  "urllc_pkt_loss": 0.00897704946433001,
+  "urllc_slot_miss": 0.00871875,
+  "urllc_res_MHz": 16.98518014640097
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 4.5,
+  "throughput_Mbps": 160.07357019492508,
+  "spectral_eff": 3.827361906296382,
+  "drop_ratio": [
+   0.0067316114445933545,
+   0.2711831998042044,
+   0.016521793911376623
+  ],
+  "delivery_ratio": [
+   0.9932683885554063,
+   0.7284777909191789,
+   0.9830487161082274
+  ],
+  "mean_delay_ms": [
+   0.0,
+   42.30905499210624,
+   116.12642545321216
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   199.0
+  ],
+  "jain_delivery": 0.9818781451628014,
+  "urllc_pkt_loss": 0.007068770236093776,
+  "urllc_slot_miss": 0.00815625,
+  "urllc_res_MHz": 18.263991000290293
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 5.0,
+  "throughput_Mbps": 152.48911376167652,
+  "spectral_eff": 3.6460174182760836,
+  "drop_ratio": [
+   0.004998983341350906,
+   0.3128585612134164,
+   0.028360502556877994
+  ],
+  "delivery_ratio": [
+   0.9950010166586485,
+   0.6864608365759046,
+   0.9704504488907488
+  ],
+  "mean_delay_ms": [
+   0.0,
+   45.27363650191609,
+   128.37599275379606
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9755239698683346,
+  "urllc_pkt_loss": 0.0051644283102541795,
+  "urllc_slot_miss": 0.00734375,
+  "urllc_res_MHz": 19.597630987021855
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 5.5,
+  "throughput_Mbps": 144.50166057563789,
+  "spectral_eff": 3.455037270739278,
+  "drop_ratio": [
+   0.0034226186835741826,
+   0.3569181820290328,
+   0.04425540962103252
+  ],
+  "delivery_ratio": [
+   0.9965773813164257,
+   0.6423206662762138,
+   0.9543073062173202
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.18626679561616,
+   138.92447454103788
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9676774443675722,
+  "urllc_pkt_loss": 0.003666940965400299,
+  "urllc_slot_miss": 0.00621875,
+  "urllc_res_MHz": 20.965132881409183
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Transformer",
+  "alpha": null,
+  "kappa": 6.0,
+  "throughput_Mbps": 136.4061543048762,
+  "spectral_eff": 3.2614735720277026,
+  "drop_ratio": [
+   0.0021393583209320085,
+   0.4014502838768231,
+   0.06489449922366265
+  ],
+  "delivery_ratio": [
+   0.9978606416790683,
+   0.5977432175426688,
+   0.9334920913964925
+  ],
+  "mean_delay_ms": [
+   0.0,
+   48.42706724600184,
+   148.3519604981083
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9584965538100717,
+  "urllc_pkt_loss": 0.0024516269589719966,
+  "urllc_slot_miss": 0.00503125,
+  "urllc_res_MHz": 22.342529872510962
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 0.0,
+  "throughput_Mbps": 202.18215905077454,
+  "spectral_eff": 4.834179013695941,
+  "drop_ratio": [
+   0.09744572566417567,
+   0.02587126461547862,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9025542743358497,
+   0.9741287353845364,
+   1.0000000000000047
+  ],
+  "mean_delay_ms": [
+   0.0,
+   19.754886356546763,
+   34.88675437524765
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   135.0
+  ],
+  "jain_delivery": 0.9981559949698003,
+  "urllc_pkt_loss": 0.10559845027777669,
+  "urllc_slot_miss": 0.2883125,
+  "urllc_res_MHz": 8.441011995004978
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 0.5,
+  "throughput_Mbps": 200.12773738400094,
+  "spectral_eff": 4.7850577551564815,
+  "drop_ratio": [
+   0.05232565001982936,
+   0.04338747934961681,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9476743499802218,
+   0.9566125206503812,
+   0.9999999999999982
+  ],
+  "mean_delay_ms": [
+   0.0,
+   22.469485746955804,
+   41.926892445721485
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   146.0
+  ],
+  "jain_delivery": 0.9994430603796894,
+  "urllc_pkt_loss": 0.05306171196533074,
+  "urllc_slot_miss": 0.114421875,
+  "urllc_res_MHz": 9.391067821720721
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 1.0,
+  "throughput_Mbps": 196.8916841615624,
+  "spectral_eff": 4.707683665135082,
+  "drop_ratio": [
+   0.03305545858530567,
+   0.06396519671615558,
+   0.0
+  ],
+  "delivery_ratio": [
+   0.9669445414146556,
+   0.9360348032838544,
+   0.9999999999999902
+  ],
+  "mean_delay_ms": [
+   0.0,
+   25.075555169713663,
+   49.47981726972205
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   156.0
+  ],
+  "jain_delivery": 0.9992719898555097,
+  "urllc_pkt_loss": 0.03715107298052479,
+  "urllc_slot_miss": 0.064546875,
+  "urllc_res_MHz": 10.387559598462696
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 1.5,
+  "throughput_Mbps": 192.96022570330743,
+  "spectral_eff": 4.613682423574788,
+  "drop_ratio": [
+   0.02332396855545907,
+   0.08710947710109204,
+   0.00010291169656513106
+  ],
+  "delivery_ratio": [
+   0.976676031444519,
+   0.9128898402837107,
+   0.9998970883034336
+  ],
+  "mean_delay_ms": [
+   0.0,
+   27.37796259001677,
+   56.92662284654162
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   165.0
+  ],
+  "jain_delivery": 0.9985434872714744,
+  "urllc_pkt_loss": 0.024715759577816188,
+  "urllc_slot_miss": 0.0335625,
+  "urllc_res_MHz": 11.423156462822902
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 2.0,
+  "throughput_Mbps": 188.6181384516005,
+  "spectral_eff": 4.509863040270216,
+  "drop_ratio": [
+   0.01778591403903246,
+   0.11194357891703538,
+   0.0002663761624282871
+  ],
+  "delivery_ratio": [
+   0.9822140859609806,
+   0.8880348933038109,
+   0.9997040066587587
+  ],
+  "mean_delay_ms": [
+   0.0,
+   29.630438525002376,
+   65.02490283923866
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   174.00000000000003
+  ],
+  "jain_delivery": 0.9973789191365771,
+  "urllc_pkt_loss": 0.018220523057499053,
+  "urllc_slot_miss": 0.019671875,
+  "urllc_res_MHz": 12.484555594681947
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 2.5,
+  "throughput_Mbps": 183.7258706779373,
+  "spectral_eff": 4.392888830914363,
+  "drop_ratio": [
+   0.014313515147603314,
+   0.13954886467943792,
+   0.0005146879449344945
+  ],
+  "delivery_ratio": [
+   0.9856864848523953,
+   0.8604067572454749,
+   0.999430063298563
+  ],
+  "mean_delay_ms": [
+   0.0,
+   31.989577168189737,
+   73.87712822708174
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   183.0
+  ],
+  "jain_delivery": 0.9956701367413938,
+  "urllc_pkt_loss": 0.015469661116382722,
+  "urllc_slot_miss": 0.014953125,
+  "urllc_res_MHz": 13.587527536522707
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 3.0,
+  "throughput_Mbps": 178.4061617405343,
+  "spectral_eff": 4.265694495742059,
+  "drop_ratio": [
+   0.011886298137472948,
+   0.16935581859964138,
+   0.001662355891553048
+  ],
+  "delivery_ratio": [
+   0.988113701862524,
+   0.830570504932351,
+   0.9982512355864472
+  ],
+  "mean_delay_ms": [
+   0.0,
+   34.31810935720879,
+   83.35121517797342
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   191.0
+  ],
+  "jain_delivery": 0.9933602451086527,
+  "urllc_pkt_loss": 0.012508809714112473,
+  "urllc_slot_miss": 0.010828125,
+  "urllc_res_MHz": 14.72473270182176
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 3.5,
+  "throughput_Mbps": 172.65148301920667,
+  "spectral_eff": 4.128100025310975,
+  "drop_ratio": [
+   0.009968679880701457,
+   0.20145761025209732,
+   0.004534774325915651
+  ],
+  "delivery_ratio": [
+   0.9900313201192991,
+   0.7984335163045843,
+   0.9953436233174664
+  ],
+  "mean_delay_ms": [
+   0.0,
+   36.93008719482758,
+   94.05836789934496
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   195.0
+  ],
+  "jain_delivery": 0.9903500889557199,
+  "urllc_pkt_loss": 0.010311794976789603,
+  "urllc_slot_miss": 0.0091875,
+  "urllc_res_MHz": 15.897581531062825
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 4.0,
+  "throughput_Mbps": 166.3586837178551,
+  "spectral_eff": 3.9776390822543988,
+  "drop_ratio": [
+   0.008166471738342741,
+   0.23647746435990838,
+   0.009406106491361492
+  ],
+  "delivery_ratio": [
+   0.991833528261657,
+   0.7633767653882204,
+   0.9904373627953835
+  ],
+  "mean_delay_ms": [
+   0.0,
+   39.73431336884658,
+   105.54194001725253
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   198.0
+  ],
+  "jain_delivery": 0.9864241756914639,
+  "urllc_pkt_loss": 0.008306395622769682,
+  "urllc_slot_miss": 0.008546875,
+  "urllc_res_MHz": 17.116346426949555
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 4.5,
+  "throughput_Mbps": 159.3648776528794,
+  "spectral_eff": 3.8104170550295615,
+  "drop_ratio": [
+   0.006466453207038558,
+   0.2750601727972299,
+   0.01714642792230879
+  ],
+  "delivery_ratio": [
+   0.993533546792963,
+   0.7245270627581756,
+   0.9822770717977736
+  ],
+  "mean_delay_ms": [
+   0.0,
+   42.72114229812623,
+   117.65279243834357
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9813038701998262,
+  "urllc_pkt_loss": 0.007083207011548108,
+  "urllc_slot_miss": 0.00815625,
+  "urllc_res_MHz": 18.39404240452656
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 5.0,
+  "throughput_Mbps": 151.76063889644686,
+  "spectral_eff": 3.628599571310596,
+  "drop_ratio": [
+   0.004763088965247937,
+   0.31689805757045053,
+   0.029051198444519425
+  ],
+  "delivery_ratio": [
+   0.9952369110347514,
+   0.6824034464926966,
+   0.9697083810346689
+  ],
+  "mean_delay_ms": [
+   0.0,
+   45.58964709537828,
+   129.79977956515592
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9748160225224524,
+  "urllc_pkt_loss": 0.005155241271328695,
+  "urllc_slot_miss": 0.007328125,
+  "urllc_res_MHz": 19.723858766138378
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 5.5,
+  "throughput_Mbps": 143.81197830561734,
+  "spectral_eff": 3.4385469554142043,
+  "drop_ratio": [
+   0.0032383045387757393,
+   0.3607442855351488,
+   0.04508070001229068
+  ],
+  "delivery_ratio": [
+   0.996761695461224,
+   0.6384885034499543,
+   0.9534573524099799
+  ],
+  "mean_delay_ms": [
+   0.0,
+   47.37118968397338,
+   140.0705282444292
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.9668957750084102,
+  "urllc_pkt_loss": 0.003424140650941081,
+  "urllc_slot_miss": 0.00603125,
+  "urllc_res_MHz": 21.08276868227936
+ },
+ {
+  "seed": 1,
+  "scenario": "base",
+  "load": 0.9,
+  "method": "sweep-Mu",
+  "forecaster": "Bayes",
+  "alpha": null,
+  "kappa": 6.0,
+  "throughput_Mbps": 135.76738176624767,
+  "spectral_eff": 3.2462005092843778,
+  "drop_ratio": [
+   0.001998036491246426,
+   0.40498537356285186,
+   0.06583085783623012
+  ],
+  "delivery_ratio": [
+   0.998001963508755,
+   0.5942024858664027,
+   0.9325310648685586
+  ],
+  "mean_delay_ms": [
+   0.0,
+   48.52808134788756,
+   149.33917593160052
+  ],
+  "p99_delay_ms": [
+   0.0,
+   50.0,
+   200.0
+  ],
+  "jain_delivery": 0.957661866684631,
+  "urllc_pkt_loss": 0.002034272904928584,
+  "urllc_slot_miss": 0.00446875,
+  "urllc_res_MHz": 22.45057639268083
+ }
+]

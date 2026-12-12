@@ -7,24 +7,29 @@ CLASSES = ['URLLC', 'eMBB', 'mMTC']
 U_PKT_BITS, U_RATE, U_P_ON, U_P_OFF = 2048, (6., 40.), 0.01, 0.05
 E_BASE, E_AMP, E_PERIOD, E_PHI, E_SD = 180000., 60000., 2000., 0.95, 30000.
 M_DEVICES, M_PKT_BITS, M_P, M_P_STORM, M_Q_STORM, M_LEN = 360, 1024, 0.01, 0.08, 0.002, (10, 30)
+# v2 drift case: from slot drift_at, URLLC bursts start twice as often and both rates are 1.5x.
+DRIFT_P_ON, DRIFT_RATE = 2.0, 1.5
 
 
 def embb_trend(t):
     return E_BASE + E_AMP * np.sin(2 * np.pi * np.asarray(t) / E_PERIOD)
 
 
-def generate(n, seed):
+def generate(n, seed, drift_at=None):
     r = np.random.default_rng(seed)
     t = np.arange(n)
 
     # URLLC: two-state Markov-modulated Poisson process (MMPP), 256-byte packets.
     # Normal state 6 pkt/slot, burst state 40 pkt/slot; mean burst length 20 slots.
     burst = np.zeros(n, bool)
+    after = np.zeros(n, bool) if drift_at is None else np.arange(n) >= drift_at
     s = False
     for k in range(n):
-        s = (r.random() >= U_P_OFF) if s else (r.random() < U_P_ON)
+        p_on = U_P_ON * (DRIFT_P_ON if after[k] else 1.)
+        s = (r.random() >= U_P_OFF) if s else (r.random() < p_on)
         burst[k] = s
-    u = r.poisson(np.where(burst, U_RATE[1], U_RATE[0])) * U_PKT_BITS
+    lam = np.where(burst, U_RATE[1], U_RATE[0]) * np.where(after, DRIFT_RATE, 1.)
+    u = r.poisson(lam) * U_PKT_BITS
 
     # eMBB: slow periodic trend (period 2 s) plus AR(1) fluctuation, std 30 kbit.
     noise = np.zeros(n)

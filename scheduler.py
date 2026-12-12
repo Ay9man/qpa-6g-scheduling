@@ -14,6 +14,7 @@ DT = 1e-3                                  # slot length, s
 R = EFF * DT                               # bits per Hz per slot
 DEADLINE = np.array([0, 50, 200])          # max queueing delay, slots (URLLC: same slot)
 W = np.array([3., 2., 1.])                 # priority weights URLLC > eMBB > mMTC
+U_PKT = 2048                               # URLLC packet size, bits (traffic.U_PKT_BITS)
 
 
 def paper_rule(pred, q, B):
@@ -91,8 +92,9 @@ def maxweight(pred, q, B):
     return b + left * W / W.sum()
 
 
-def simulate(arr, pred, policy, B, keep_trace=False):
+def simulate(arr, pred, policy, B, keep_trace=False, keep_miss=False):
     n = len(arr)
+    cap_u = np.zeros(n)
     queues = [deque() for _ in range(3)]
     backlog = np.zeros(3)
     served = np.zeros(3)
@@ -103,6 +105,7 @@ def simulate(arr, pred, policy, B, keep_trace=False):
     for t in range(n):
         b = policy(pred[t], backlog.copy(), B)
         cap = b * R
+        cap_u[t] = cap[0]
         if keep_trace:
             qtrace[t] = backlog
             btrace[t] = b
@@ -143,6 +146,16 @@ def simulate(arr, pred, policy, B, keep_trace=False):
         p99_delay_ms=(p99 * DT * 1e3).tolist(),
         jain_delivery=float(ratio.sum()**2 / (3 * (ratio**2).sum())),
     )
+    # URLLC per-packet loss. URLLC has a 0-slot budget, so its queue is empty at each
+    # slot start and slot t serves min(A_u(t), capacity) bits of that slot's packets.
+    n_pkt = np.rint(arr[:, 0] / U_PKT)
+    ok_pkt = np.minimum(np.floor(np.minimum(arr[:, 0], cap_u) / U_PKT + 1e-9), n_pkt)
+    lost = n_pkt - ok_pkt
+    out['urllc_pkt_loss'] = float(lost.sum() / max(n_pkt.sum(), 1))
+    out['urllc_slot_miss'] = float((lost > 0).mean())
+    out['urllc_res_MHz'] = float(cap_u.mean() / R[0] / 1e6)
+    if keep_miss:
+        out['miss'] = lost > 0
     if keep_trace:
         out['trace'] = dict(queue=qtrace, bandwidth=btrace)
     return out
