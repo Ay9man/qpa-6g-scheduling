@@ -58,4 +58,4 @@ Results depend on the random seed only. Small differences in the neural results 
 
 ## License
 
-MIT License. See `LICENSE`.
+CC BY 4.0. See `LICENSE`.
