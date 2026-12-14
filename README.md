@@ -1,5 +1,7 @@
 # QPA: Queue-Aware Predictive Bandwidth Allocation for Multi-Service 6G RAN
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25215029.svg)](https://doi.org/10.5281/zenodo.25215029)
+
 Code and results for the paper *"Queue-Aware Predictive Bandwidth Allocation for Multi-Service 6G Radio Access: How Much Does the Forecaster Matter?"*
 
 The code reproduces every number, table and figure in the paper:
